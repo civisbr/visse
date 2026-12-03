@@ -1,6 +1,12 @@
 import { appendFile } from "node:fs/promises";
 import { CONFERIDO_EM, ouvidoriasMP, type CanalMP } from "../../src/lib/ouvidorias";
-import { classificarErro, classificarStatus, diasDesde, type Veredito } from "./contatos-regras";
+import {
+  classificarErro,
+  classificarStatus,
+  detalheErro,
+  diasDesde,
+  type Veredito,
+} from "./contatos-regras";
 
 const LIMITE_DIAS = 90;
 const HEADERS = {
@@ -15,13 +21,6 @@ const alvos = canais.flatMap((o) =>
     .map((url) => ({ sigla: o.sigla, url })),
 );
 
-// O detalhe vai para o log do runner e para uma tabela Markdown: "::" abriria comando de workflow e "|" quebraria a tabela.
-const limpar = (t: string) =>
-  t
-    .replace(/[\r\n|]+/g, " ")
-    .replace(/::/g, ": :")
-    .slice(0, 120);
-
 async function testar(url: string): Promise<{ veredito: Veredito; detalhe: string }> {
   try {
     const r = await fetch(url, {
@@ -32,9 +31,7 @@ async function testar(url: string): Promise<{ veredito: Veredito; detalhe: strin
     await r.body?.cancel();
     return { veredito: classificarStatus(r.status), detalhe: `HTTP ${r.status}` };
   } catch (e) {
-    const err = e as { code?: string; cause?: { code?: string } };
-    const causa = err?.code ?? err?.cause?.code;
-    return { veredito: classificarErro(e), detalhe: limpar(causa ?? String(e)) };
+    return { veredito: classificarErro(e), detalhe: detalheErro(e) };
   }
 }
 
