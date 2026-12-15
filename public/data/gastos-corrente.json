@@ -1,14 +1,14 @@
 {
  "aviso": "Valores parciais: despesas liquidadas até o último bimestre que cada prefeitura enviou ao Tesouro Nacional (SICONFI), que podem ser retificadas e não equivalem a parecer do Tribunal de Contas. Saúde e educação são despesas por função e incluem recursos de outras esferas. O percentual de pessoal vem do último quadrimestre ou semestre enviado. O ano ainda não fechou, e os mínimos legais de 15% e 25% não são avaliados aqui.",
  "fonte": "SICONFI / Tesouro Nacional (RREO Anexo 02 e RGF Anexo 01, Poder Executivo)",
- "geradoEm": "2026-12-07T23:07:21.758Z",
+ "geradoEm": "2026-12-15T06:45:58.064Z",
  "exercicio": 2026,
  "parcial": true,
  "cobertura": {
   "universo": 1793,
   "publicados": 1360,
   "semDespesas": 433,
-  "semPessoal": 4,
+  "semPessoal": 3,
   "falhas": 0,
   "falhasRgf": 0,
   "rejeitados": 0,
@@ -2252,9 +2252,9 @@
    "nome": "Barra D'Alcântara",
    "uf": "PI",
    "populacao": 4099,
-   "despesaTotal": 29040713.35,
-   "saude": 8093248.27,
-   "educacao": 8247334.58,
+   "despesaTotal": 36329589.08,
+   "saude": 9794786.69,
+   "educacao": 10360351.02,
    "pessoal": {
     "percentual": 31.13,
     "limite": 54,
@@ -2264,7 +2264,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -2444,9 +2444,9 @@
    "nome": "Cabeceiras do Piauí",
    "uf": "PI",
    "populacao": 10466,
-   "despesaTotal": 40972521.74,
-   "saude": 9049902.5,
-   "educacao": 21602216.31,
+   "despesaTotal": 54327728.34,
+   "saude": 11249389,
+   "educacao": 29097529.46,
    "pessoal": {
     "percentual": 49.06,
     "limite": 54,
@@ -2456,7 +2456,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -2732,9 +2732,9 @@
    "nome": "Colônia do Gurguéia",
    "uf": "PI",
    "populacao": 6294,
-   "despesaTotal": 39927773.4,
-   "saude": 9991242.27,
-   "educacao": 13935235.75,
+   "despesaTotal": 48583741.67,
+   "saude": 11846860.81,
+   "educacao": 17601727.88,
    "pessoal": {
     "percentual": 43.62,
     "limite": 54,
@@ -2744,7 +2744,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -3092,9 +3092,9 @@
    "nome": "Joca Marques",
    "uf": "PI",
    "populacao": 5552,
-   "despesaTotal": 34547676.85,
-   "saude": 5406333.39,
-   "educacao": 17859316.39,
+   "despesaTotal": 43674228.04,
+   "saude": 7107992.2,
+   "educacao": 22199395.01,
    "pessoal": {
     "percentual": 51.14,
     "limite": 54,
@@ -3104,7 +3104,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -3140,9 +3140,9 @@
    "nome": "Júlio Borges",
    "uf": "PI",
    "populacao": 5501,
-   "despesaTotal": 33727920.83,
-   "saude": 8266425.14,
-   "educacao": 13404800.92,
+   "despesaTotal": 41006134.14,
+   "saude": 9996664.51,
+   "educacao": 16947560.41,
    "pessoal": {
     "percentual": 44.67,
     "limite": 54,
@@ -3152,7 +3152,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -3284,9 +3284,9 @@
    "nome": "Marcos Parente",
    "uf": "PI",
    "populacao": 4863,
-   "despesaTotal": 22915511.22,
-   "saude": 6336144.15,
-   "educacao": 9017464.69,
+   "despesaTotal": 28592309.65,
+   "saude": 7923049.23,
+   "educacao": 11385181.72,
    "pessoal": {
     "percentual": 47.91,
     "limite": 54,
@@ -3296,7 +3296,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -3380,9 +3380,9 @@
    "nome": "Murici dos Portelas",
    "uf": "PI",
    "populacao": 10210,
-   "despesaTotal": 43894288.2,
-   "saude": 10953571.56,
-   "educacao": 14096152.34,
+   "despesaTotal": 53622099.25,
+   "saude": 13098992.74,
+   "educacao": 17721406.51,
    "pessoal": {
     "percentual": 45.86,
     "limite": 54,
@@ -3392,7 +3392,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -3548,9 +3548,9 @@
    "nome": "Palmeirais",
    "uf": "PI",
    "populacao": 13458,
-   "despesaTotal": 62097207.71,
-   "saude": 13524767.72,
-   "educacao": 27030309.3,
+   "despesaTotal": 78715541.28,
+   "saude": 18635746.03,
+   "educacao": 34041227.29,
    "pessoal": {
     "percentual": 39.76,
     "limite": 54,
@@ -3560,7 +3560,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -3611,9 +3611,9 @@
    "nome": "Pavussu",
    "uf": "PI",
    "populacao": 3697,
-   "despesaTotal": 25032153.81,
-   "saude": 5746394.71,
-   "educacao": 8918831.95,
+   "despesaTotal": 31412847.14,
+   "saude": 7184725.47,
+   "educacao": 10995681.31,
    "pessoal": {
     "percentual": 39.07,
     "limite": 54,
@@ -3623,7 +3623,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -3683,9 +3683,9 @@
    "nome": "Pimenteiras",
    "uf": "PI",
    "populacao": 11487,
-   "despesaTotal": 43067891.25,
-   "saude": 10468931.61,
-   "educacao": 16011684.6,
+   "despesaTotal": 54484471.21,
+   "saude": 13044506.29,
+   "educacao": 20504894.02,
    "pessoal": {
     "percentual": 31.36,
     "limite": 54,
@@ -3695,7 +3695,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -3851,9 +3851,9 @@
    "nome": "Santa Filomena",
    "uf": "PI",
    "populacao": 6210,
-   "despesaTotal": 43946909.88,
-   "saude": 9354254.23,
-   "educacao": 15523344.29,
+   "despesaTotal": 55305019.46,
+   "saude": 11756055.23,
+   "educacao": 19538854.16,
    "pessoal": {
     "percentual": 34.94,
     "limite": 54,
@@ -3863,7 +3863,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -3923,9 +3923,9 @@
    "nome": "São Félix do Piauí",
    "uf": "PI",
    "populacao": 2879,
-   "despesaTotal": 23052669.61,
-   "saude": 6866735.56,
-   "educacao": 7066643.18,
+   "despesaTotal": 28792008.93,
+   "saude": 8787078.22,
+   "educacao": 8847385.05,
    "pessoal": {
     "percentual": 46.1,
     "limite": 54,
@@ -3935,7 +3935,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -5027,9 +5027,9 @@
    "nome": "Capistrano",
    "uf": "CE",
    "populacao": 17795,
-   "despesaTotal": 96793697.28,
-   "saude": 22263473.75,
-   "educacao": 32461874.44,
+   "despesaTotal": 121509616.71,
+   "saude": 28044550.54,
+   "educacao": 41482604.26,
    "pessoal": {
     "percentual": 49.72,
     "limite": 54,
@@ -5039,7 +5039,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -5267,9 +5267,9 @@
    "nome": "Choró",
    "uf": "CE",
    "populacao": 12352,
-   "despesaTotal": 65143803.09,
-   "saude": 14303394.17,
-   "educacao": 27805879.82,
+   "despesaTotal": 81722836.79,
+   "saude": 17829912.38,
+   "educacao": 34745996.4,
    "pessoal": {
     "percentual": 45.37,
     "limite": 54,
@@ -5279,7 +5279,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -7331,9 +7331,9 @@
    "nome": "Pires Ferreira",
    "uf": "CE",
    "populacao": 10984,
-   "despesaTotal": 51226431.76,
-   "saude": 13266720.69,
-   "educacao": 18295626.99,
+   "despesaTotal": 64302230.67,
+   "saude": 16180243.29,
+   "educacao": 23566545.36,
    "pessoal": {
     "percentual": 45.22,
     "limite": 54,
@@ -7343,7 +7343,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -7595,9 +7595,9 @@
    "nome": "Saboeiro",
    "uf": "CE",
    "populacao": 13943,
-   "despesaTotal": 79153526.21,
-   "saude": 17459067.91,
-   "educacao": 33030684.63,
+   "despesaTotal": 100135261.86,
+   "saude": 21874287.67,
+   "educacao": 42602744.04,
    "pessoal": {
     "percentual": 46.29,
     "limite": 54,
@@ -7607,7 +7607,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -9827,9 +9827,9 @@
    "nome": "Taipu",
    "uf": "RN",
    "populacao": 11708,
-   "despesaTotal": 40156711.82,
-   "saude": 11839957.23,
-   "educacao": 14973123.83,
+   "despesaTotal": 51464146.4,
+   "saude": 15121998.18,
+   "educacao": 19458394.07,
    "pessoal": {
     "percentual": 49.96,
     "limite": 54,
@@ -9839,7 +9839,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -19163,9 +19163,9 @@
    "nome": "Barra de São Miguel",
    "uf": "AL",
    "populacao": 8123,
-   "despesaTotal": 63463284.33,
-   "saude": 13232542.3,
-   "educacao": 19701369.35,
+   "despesaTotal": 79921214.61,
+   "saude": 17010529.34,
+   "educacao": 24890265.77,
    "pessoal": {
     "percentual": 44.37,
     "limite": 54,
@@ -19175,7 +19175,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -19307,9 +19307,9 @@
    "nome": "Canapi",
    "uf": "AL",
    "populacao": 15730,
-   "despesaTotal": 109358335.73,
-   "saude": 21648237.65,
-   "educacao": 54691906.17,
+   "despesaTotal": 135788884.57,
+   "saude": 27059944.07,
+   "educacao": 66886353.13,
    "pessoal": {
     "percentual": 51.37,
     "limite": 54,
@@ -19319,7 +19319,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -19455,18 +19455,18 @@
    "saude": 101664994.47,
    "educacao": 130460849.13,
    "pessoal": {
-    "percentual": 53.47,
+    "percentual": 51.1,
     "limite": 54,
     "alerta": 48.6,
     "prudencial": 51.3,
-    "rcl": 450064576.46
+    "rcl": 485766710.14
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
     "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
-     "numero": 1
+     "numero": 2
     }
    }
   },
@@ -20075,9 +20075,9 @@
    "nome": "Minador do Negrão",
    "uf": "AL",
    "populacao": 4935,
-   "despesaTotal": 35504546.57,
-   "saude": 6018692.89,
-   "educacao": 12600804.2,
+   "despesaTotal": 46264377.37,
+   "saude": 7875898.29,
+   "educacao": 16446491.74,
    "pessoal": {
     "percentual": 52.92,
     "limite": 54,
@@ -20087,7 +20087,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -20147,9 +20147,9 @@
    "nome": "Olho d'Água das Flores",
    "uf": "AL",
    "populacao": 21135,
-   "despesaTotal": 90125340.85,
-   "saude": 17665754.25,
-   "educacao": 34304625.34,
+   "despesaTotal": 118482459.25,
+   "saude": 23345672.46,
+   "educacao": 45151492.38,
    "pessoal": {
     "percentual": 46.73,
     "limite": 54,
@@ -20159,7 +20159,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -20195,9 +20195,9 @@
    "nome": "Olivença",
    "uf": "AL",
    "populacao": 11047,
-   "despesaTotal": 42428119.17,
-   "saude": 7543164.45,
-   "educacao": 15158782.95,
+   "despesaTotal": 65280347.83,
+   "saude": 10373358.11,
+   "educacao": 26872420.04,
    "pessoal": {
     "percentual": 47.47,
     "limite": 54,
@@ -20207,7 +20207,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 3,
+    "bimestre": 4,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -20219,9 +20219,9 @@
    "nome": "Ouro Branco",
    "uf": "AL",
    "populacao": 11706,
-   "despesaTotal": 60166869.79,
-   "saude": 9250649.92,
-   "educacao": 25571613.46,
+   "despesaTotal": 76923340.72,
+   "saude": 11923126.12,
+   "educacao": 33349913.16,
    "pessoal": {
     "percentual": 49.46,
     "limite": 54,
@@ -20231,7 +20231,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -20363,9 +20363,9 @@
    "nome": "Paulo Jacinto",
    "uf": "AL",
    "populacao": 6691,
-   "despesaTotal": 39849802,
-   "saude": 10653446.31,
-   "educacao": 9765699.6,
+   "despesaTotal": 49751278.87,
+   "saude": 13176220.7,
+   "educacao": 11923600.71,
    "pessoal": {
     "percentual": 56.16,
     "limite": 54,
@@ -20375,7 +20375,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -20411,9 +20411,9 @@
    "nome": "Piaçabuçu",
    "uf": "AL",
    "populacao": 16192,
-   "despesaTotal": 84492976.79,
-   "saude": 17992117.5,
-   "educacao": 22701947.19,
+   "despesaTotal": 101662511.18,
+   "saude": 21922306.55,
+   "educacao": 28982362.7,
    "pessoal": {
     "percentual": 32.83,
     "limite": 54,
@@ -20423,7 +20423,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -20723,9 +20723,9 @@
    "nome": "São Miguel dos Campos",
    "uf": "AL",
    "populacao": 53380,
-   "despesaTotal": 320220982.86,
-   "saude": 90802938.36,
-   "educacao": 106704700.83,
+   "despesaTotal": 406305297.91,
+   "saude": 117617747.36,
+   "educacao": 132885002.11,
    "pessoal": {
     "percentual": 37.88,
     "limite": 54,
@@ -20735,7 +20735,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -20747,9 +20747,9 @@
    "nome": "São Sebastião",
    "uf": "AL",
    "populacao": 32707,
-   "despesaTotal": 163650743.26,
-   "saude": 33444014.15,
-   "educacao": 61615089.15,
+   "despesaTotal": 205467469.03,
+   "saude": 44737009.67,
+   "educacao": 74559883.04,
    "pessoal": {
     "percentual": 47.2,
     "limite": 54,
@@ -20759,7 +20759,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -20891,9 +20891,9 @@
    "nome": "Traipu",
    "uf": "AL",
    "populacao": 24106,
-   "despesaTotal": 149414245.53,
-   "saude": 23903477.21,
-   "educacao": 71754551.73,
+   "despesaTotal": 190435128.21,
+   "saude": 31424774.44,
+   "educacao": 94438549.71,
    "pessoal": {
     "percentual": 51.46,
     "limite": 54,
@@ -20903,7 +20903,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -21059,9 +21059,9 @@
    "nome": "Areia Branca",
    "uf": "SE",
    "populacao": 18626,
-   "despesaTotal": 80799488.93,
-   "saude": 16598249.5,
-   "educacao": 30497272.69,
+   "despesaTotal": 101290259.47,
+   "saude": 21300225.21,
+   "educacao": 37847077.59,
    "pessoal": {
     "percentual": 53.82,
     "limite": 54,
@@ -21071,7 +21071,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -21443,9 +21443,9 @@
    "nome": "Frei Paulo",
    "uf": "SE",
    "populacao": 14921,
-   "despesaTotal": 63369700.72,
-   "saude": 13192287.6,
-   "educacao": 24058768.67,
+   "despesaTotal": 77748913.92,
+   "saude": 16492444.11,
+   "educacao": 30496730.49,
    "pessoal": {
     "percentual": 51.94,
     "limite": 54,
@@ -21455,7 +21455,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -21467,9 +21467,9 @@
    "nome": "Gararu",
    "uf": "SE",
    "populacao": 11294,
-   "despesaTotal": 54407911.59,
-   "saude": 11106920.44,
-   "educacao": 21896300.5,
+   "despesaTotal": 67609740.45,
+   "saude": 14706445.69,
+   "educacao": 27280162.17,
    "pessoal": {
     "percentual": 57.17,
     "limite": 54,
@@ -21479,7 +21479,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -21563,9 +21563,9 @@
    "nome": "Indiaroba",
    "uf": "SE",
    "populacao": 16991,
-   "despesaTotal": 119680798.48,
-   "saude": 16348950.03,
-   "educacao": 51247855.42,
+   "despesaTotal": 149306771.04,
+   "saude": 20429154.61,
+   "educacao": 63961869.55,
    "pessoal": {
     "percentual": 45.78,
     "limite": 54,
@@ -21575,7 +21575,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -21827,9 +21827,9 @@
    "nome": "Malhador",
    "uf": "SE",
    "populacao": 11712,
-   "despesaTotal": 65467797.57,
-   "saude": 12736740.77,
-   "educacao": 22561350.5,
+   "despesaTotal": 76329890.86,
+   "saude": 15895625.37,
+   "educacao": 25249355.76,
    "pessoal": {
     "percentual": 60.11,
     "limite": 54,
@@ -21839,7 +21839,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -22259,9 +22259,9 @@
    "nome": "Porto da Folha",
    "uf": "SE",
    "populacao": 27348,
-   "despesaTotal": 103310479.45,
-   "saude": 27224634.79,
-   "educacao": 44874571.69,
+   "despesaTotal": 130683309.87,
+   "saude": 34145660.17,
+   "educacao": 56551139.05,
    "pessoal": {
     "percentual": 63.91,
     "limite": 54,
@@ -22271,7 +22271,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -22547,9 +22547,9 @@
    "nome": "São Domingos",
    "uf": "SE",
    "populacao": 10559,
-   "despesaTotal": 42383817.37,
-   "saude": 7373041.69,
-   "educacao": 17750734.27,
+   "despesaTotal": 53960918.86,
+   "saude": 9582096.31,
+   "educacao": 22165023.81,
    "pessoal": {
     "percentual": 58.46,
     "limite": 54,
@@ -22559,7 +22559,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -22619,9 +22619,9 @@
    "nome": "Simão Dias",
    "uf": "SE",
    "populacao": 44503,
-   "despesaTotal": 138396019.77,
-   "saude": 33745160.72,
-   "educacao": 47416927.15,
+   "despesaTotal": 173034801.72,
+   "saude": 42039790.51,
+   "educacao": 60540704.6,
    "pessoal": {
     "percentual": 59.06,
     "limite": 54,
@@ -22631,7 +22631,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -22643,9 +22643,9 @@
    "nome": "Siriri",
    "uf": "SE",
    "populacao": 7981,
-   "despesaTotal": 38442999.62,
-   "saude": 9673223.35,
-   "educacao": 12398799.26,
+   "despesaTotal": 47907657.31,
+   "saude": 12005277.22,
+   "educacao": 15426296.84,
    "pessoal": {
     "percentual": 61.96,
     "limite": 54,
@@ -22655,7 +22655,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -22715,9 +22715,9 @@
    "nome": "Tomar do Geru",
    "uf": "SE",
    "populacao": 12094,
-   "despesaTotal": 59894521.31,
-   "saude": 10189426.82,
-   "educacao": 19467516.69,
+   "despesaTotal": 75037814.49,
+   "saude": 12804097.4,
+   "educacao": 24537401.1,
    "pessoal": {
     "percentual": 61.86,
     "limite": 54,
@@ -22727,7 +22727,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -24109,13 +24109,13 @@
    "populacao": 14950,
    "despesaTotal": 72524587.69,
    "saude": 17945819.67,
-   "educacao": 31715949.27,
+   "educacao": 27628190.02,
    "pessoal": {
-    "percentual": 46.11,
+    "percentual": 46.84,
     "limite": 54,
     "alerta": 48.6,
     "prudencial": 51.3,
-    "rcl": 88818351.23
+    "rcl": 88818196.91
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
@@ -24203,9 +24203,9 @@
    "nome": "Cachoeira",
    "uf": "BA",
    "populacao": 30498,
-   "despesaTotal": 106797422.27,
-   "saude": 22450618.13,
-   "educacao": 43317006.98,
+   "despesaTotal": 134632984.91,
+   "saude": 28095016.05,
+   "educacao": 56100404.61,
    "pessoal": {
     "percentual": 53.63,
     "limite": 54,
@@ -24215,7 +24215,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -24707,9 +24707,9 @@
    "nome": "Capela do Alto Alegre",
    "uf": "BA",
    "populacao": 11035,
-   "despesaTotal": 44058600.04,
-   "saude": 10101840.65,
-   "educacao": 13367450.41,
+   "despesaTotal": 58411701.68,
+   "saude": 12890297.12,
+   "educacao": 19307457,
    "pessoal": {
     "percentual": 47.99,
     "limite": 54,
@@ -24719,7 +24719,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -24731,9 +24731,9 @@
    "nome": "Capim Grosso",
    "uf": "BA",
    "populacao": 35437,
-   "despesaTotal": 147509975.17,
-   "saude": 28194696.08,
-   "educacao": 70249185.1,
+   "despesaTotal": 188892108.43,
+   "saude": 35823698.37,
+   "educacao": 90095127.42,
    "pessoal": {
     "percentual": 49.41,
     "limite": 54,
@@ -24743,7 +24743,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -24779,9 +24779,9 @@
    "nome": "Caravelas",
    "uf": "BA",
    "populacao": 21384,
-   "despesaTotal": 97057017.72,
-   "saude": 25332608.15,
-   "educacao": 36362765.87,
+   "despesaTotal": 124472401.38,
+   "saude": 30917734.21,
+   "educacao": 46042275.11,
    "pessoal": {
     "percentual": 32.85,
     "limite": 54,
@@ -24791,7 +24791,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -24851,9 +24851,9 @@
    "nome": "Casa Nova",
    "uf": "BA",
    "populacao": 76131,
-   "despesaTotal": 238599648.49,
-   "saude": 46517326.85,
-   "educacao": 105228516.78,
+   "despesaTotal": 312159101.98,
+   "saude": 63210487.52,
+   "educacao": 136810348.94,
    "pessoal": {
     "percentual": 53.32,
     "limite": 54,
@@ -24863,7 +24863,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -25691,14 +25691,23 @@
    "nome": "Entre Rios",
    "uf": "BA",
    "populacao": 39890,
-   "despesaTotal": 31916986.37,
-   "saude": 7033465.8,
-   "educacao": 10040881.42,
-   "pessoal": null,
-   "rgfPeriodicidade": null,
+   "despesaTotal": 149335707.18,
+   "saude": 27757692.27,
+   "educacao": 48722216.18,
+   "pessoal": {
+    "percentual": 50.06,
+    "limite": 54,
+    "alerta": 48.6,
+    "prudencial": 51.3,
+    "rcl": 237158730.15
+   },
+   "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 1,
-    "pessoal": null
+    "bimestre": 4,
+    "pessoal": {
+     "tipo": "Q",
+     "numero": 2
+    }
    }
   },
   {
@@ -26066,9 +26075,9 @@
    "nome": "Guanambi",
    "uf": "BA",
    "populacao": 93488,
-   "despesaTotal": 324214191.36,
-   "saude": 95199056.95,
-   "educacao": 117916023.26,
+   "despesaTotal": 404574633.78,
+   "saude": 118497348.05,
+   "educacao": 149320169.58,
    "pessoal": {
     "percentual": 48.39,
     "limite": 54,
@@ -26078,7 +26087,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -26234,9 +26243,9 @@
    "nome": "Ibicuí",
    "uf": "BA",
    "populacao": 14264,
-   "despesaTotal": 60610348.27,
-   "saude": 13354567.03,
-   "educacao": 25634665.61,
+   "despesaTotal": 77713025.18,
+   "saude": 16893119.11,
+   "educacao": 32727795.74,
    "pessoal": {
     "percentual": 36.37,
     "limite": 54,
@@ -26246,7 +26255,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -27281,9 +27290,9 @@
    "nome": "Itapicuru",
    "uf": "BA",
    "populacao": 33284,
-   "despesaTotal": 160706785.68,
-   "saude": 27967030.71,
-   "educacao": 89087569.57,
+   "despesaTotal": 204481924.38,
+   "saude": 35013751.66,
+   "educacao": 113913732.36,
    "pessoal": {
     "percentual": 49.59,
     "limite": 54,
@@ -27293,7 +27302,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -28832,9 +28841,9 @@
    "nome": "Monte Santo",
    "uf": "BA",
    "populacao": 49807,
-   "despesaTotal": 223093053.14,
-   "saude": 44238272.35,
-   "educacao": 126907983.71,
+   "despesaTotal": 304442224.96,
+   "saude": 59628430.17,
+   "educacao": 174415126.44,
    "pessoal": {
     "percentual": 52.07,
     "limite": 54,
@@ -28844,7 +28853,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -29192,9 +29201,9 @@
    "nome": "Nova Canaã",
    "uf": "BA",
    "populacao": 13970,
-   "despesaTotal": 67137461.48,
-   "saude": 12062445.51,
-   "educacao": 36641780.23,
+   "despesaTotal": 87869079.46,
+   "saude": 16231711.48,
+   "educacao": 48357914.72,
    "pessoal": {
     "percentual": 58.7,
     "limite": 54,
@@ -29204,7 +29213,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -29816,9 +29825,9 @@
    "nome": "Pindobaçu",
    "uf": "BA",
    "populacao": 19601,
-   "despesaTotal": 123712142.47,
-   "saude": 22501419.96,
-   "educacao": 76450934.53,
+   "despesaTotal": 166507385.7,
+   "saude": 29991747.48,
+   "educacao": 102402781.16,
    "pessoal": {
     "percentual": 46.18,
     "limite": 54,
@@ -29828,7 +29837,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -29912,9 +29921,9 @@
    "nome": "Piritiba",
    "uf": "BA",
    "populacao": 17697,
-   "despesaTotal": 75164539.03,
-   "saude": 16463145.14,
-   "educacao": 31655436.76,
+   "despesaTotal": 96197875.25,
+   "saude": 21457337.2,
+   "educacao": 41025953.15,
    "pessoal": {
     "percentual": 47.03,
     "limite": 54,
@@ -29924,7 +29933,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -30728,9 +30737,9 @@
    "nome": "Santa Cruz Cabrália",
    "uf": "BA",
    "populacao": 31007,
-   "despesaTotal": 137123162,
-   "saude": 24851462.65,
-   "educacao": 59876506.81,
+   "despesaTotal": 173016379.31,
+   "saude": 30639337.4,
+   "educacao": 78411130.08,
    "pessoal": {
     "percentual": 57.29,
     "limite": 54,
@@ -30740,7 +30749,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -31112,9 +31121,9 @@
    "nome": "São Félix do Coribe",
    "uf": "BA",
    "populacao": 15780,
-   "despesaTotal": 77650081.84,
-   "saude": 15915047.65,
-   "educacao": 32595765.19,
+   "despesaTotal": 103178262.55,
+   "saude": 21131788.07,
+   "educacao": 45091949.51,
    "pessoal": {
     "percentual": 30.2,
     "limite": 54,
@@ -31124,7 +31133,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -31976,9 +31985,9 @@
    "nome": "Teolândia",
    "uf": "BA",
    "populacao": 15978,
-   "despesaTotal": 96641390.71,
-   "saude": 23187910.65,
-   "educacao": 40438362.61,
+   "despesaTotal": 73564628.91,
+   "saude": 17358321.78,
+   "educacao": 31835950.06,
    "pessoal": {
     "percentual": 47.23,
     "limite": 54,
@@ -31988,7 +31997,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 5,
+    "bimestre": 4,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -32048,9 +32057,9 @@
    "nome": "Tucano",
    "uf": "BA",
    "populacao": 51016,
-   "despesaTotal": 243716337.24,
-   "saude": 45067952.4,
-   "educacao": 112719286.14,
+   "despesaTotal": 324571188.32,
+   "saude": 62902748.91,
+   "educacao": 151992758.21,
    "pessoal": {
     "percentual": 48.34,
     "limite": 54,
@@ -32060,7 +32069,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
