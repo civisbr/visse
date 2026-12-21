@@ -1,847 +1,631 @@
 {
  "aviso": "Indicador estatístico automático sobre dados abertos. Não indica irregularidade nem culpa; serve apenas para priorizar conferência nas fontes oficiais.",
  "fonte": "PNCP (pncp.gov.br) e BrasilAPI (CNPJ)",
- "geradoEm": "2026-11-09T23:16:06.730Z",
+ "geradoEm": "2026-12-21T20:59:33.856Z",
  "janelaDias": 30,
- "analisados": 10303,
+ "analisados": 11314,
  "cnpjConsultados": 3000,
- "cnpjCortados": 305,
- "cnpjFalhas": 8,
- "alertasTotal": 57,
+ "cnpjCortados": 715,
+ "cnpjFalhas": 0,
+ "alertasTotal": 50,
  "alertasDescartados": {
-  "cpfNoObjeto": 2,
+  "cpfNoObjeto": 0,
   "semVerificacao": 0,
-  "pessoaFisica": 9,
+  "pessoaFisica": 16,
   "acimaDoLimite": 0
  },
  "alertas": [
   {
    "contrato": {
-    "id": "13071253000106-2-000084/2026",
-    "orgao": "MUNICIPIO DE PRESIDENTE TANCREDO NEVES",
-    "municipio": "Presidente Tancredo Neves",
+    "id": "05491593000150-2-000016/2026",
+    "orgao": "INSTITUTO DE PREVIDENCIA DOS SERVIDORES PUBLICOS DO MUNICIPIO DE MORRO DO CHAPEU",
+    "municipio": "Morro do Chapéu",
     "uf": "BA",
-    "objeto": "Constitui objeto do presente contrato o credenciamento de empresa especializada para a Prestacao de \r\nservicos de saude aos usuarios do Sistema Unico de Saude de Presidente Tancredo Neves",
-    "fornecedor": " LABOCLIV LABORATORIO E CLINICA MEDICA DO VALE LTDA",
-    "cnpj": "04660721001312",
-    "valorInicial": 2888874,
-    "valorAcumulado": 28888874,
-    "assinatura": "2026-08-26",
-    "link": "https://pncp.gov.br/app/contratos/13071253000106/2026/84"
+    "objeto": "Contratação de empresa especializada para fornecimento de solução integrada de gestão previdenciária municipal para RPPS, com cessão/licenciamento de uso de software e prestação de serviços de implantação, configuração, migração de dados, treinamento, suporte técnico, manutenção e atualizações legais e tecnológicas, voltada ao gerenciamento das aposentadorias, dos benefícios previdenciários, da perícia médica e das demais rotinas operacionais do Instituto de Previdência dos Servidores Públicos de Morro do Chapéu (MorroPrev), conforme as especificações, quantidades e condições constantes do Termo de Referência (Anexo I).",
+    "fornecedor": "ITERATIVA SOLUCOES EM IA LTDA",
+    "cnpj": "57911789000150",
+    "valorInicial": 9600,
+    "valorAcumulado": 64600,
+    "assinatura": "2026-12-08",
+    "link": "https://pncp.gov.br/app/contratos/05491593000150/2026/16"
    },
    "regra": "aditivo-alto",
-   "detalhe": "Valor subiu 900% sobre o contratado.",
+   "detalhe": "Valor subiu 572,9% sobre o contratado.",
    "prioridade": 100
   },
   {
    "contrato": {
-    "id": "10358190000177-2-000242/2026",
-    "orgao": "MUNICIPIO DE PETROLINA",
-    "municipio": "Petrolina",
-    "uf": "PE",
-    "objeto": "Eventual contratacao de empresa para EXECUCAO DOS SERVICOS DE ENGENHARIA PARA MANUTENCAO DE PRACAS, PARQUE E JARDINS NO MUNICIPIO DE PETROLINA/PE, para atender as necessidades da Secretaria de Servicos Publicos e Defesa Civil, conforme solicitacao da...",
-    "fornecedor": "liga engenharia ltda",
-    "cnpj": "15270565000166",
-    "valorInicial": 1255453.97,
-    "valorAcumulado": 8664568.95,
-    "assinatura": "2026-05-14",
-    "link": "https://pncp.gov.br/app/contratos/10358190000177/2026/242"
-   },
-   "regra": "aditivo-alto",
-   "detalhe": "Valor subiu 590,1% sobre o contratado.",
-   "prioridade": 100
-  },
-  {
-   "contrato": {
-    "id": "13891510000148-2-000096/2026",
-    "orgao": "MUNICIPIO DE JOAO DOURADO",
-    "municipio": "João Dourado",
-    "uf": "BA",
-    "objeto": "CONTRATACAO DE EMPRESA PARA PRESTACAO DE SERVICOS DE PLANTONISTA VISANDO O ATENDIMENTO DAS DEMANDAS DO HOSPITAL MUNICIPAL DE JOAO DOURADOBA CONFORME CONDICOES ESTABELECIDAS NO PROCESSO DE CREDENCIAMENTO N 0042025",
-    "fornecedor": "LR PRESTACAO DE SERVICOS MEDICOS LTDA",
-    "cnpj": "66869312000144",
-    "valorInicial": 10747,
-    "valorAcumulado": 1074679,
-    "assinatura": "2026-10-23",
-    "link": "https://pncp.gov.br/app/contratos/13891510000148/2026/96"
-   },
-   "regra": "aditivo-alto",
-   "detalhe": "Valor subiu 9.899,8% sobre o contratado.",
-   "prioridade": 100
-  },
-  {
-   "contrato": {
-    "id": "14126981000122-2-000071/2026",
-    "orgao": "MUNICIPIO DE ENTRE RIOS",
-    "municipio": "Entre Rios",
-    "uf": "BA",
-    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO, NA FORMA DE PRESTAÇÃO DE SERVIÇO, MENOR VALOR GLOBAL, SOB EMPREITADA POR PREÇO UNITÁRIO, DOS SERVIÇOS DE LIMPEZA URBANA NO MUNICÍPIO DE ENTRE RIOS, ESTADO DA BAHIA.",
-    "fornecedor": "CONSÓRCIO ENTRE RIOS SUSTENTÁVEL SPE LTDA",
-    "cnpj": "67991212000159",
-    "valorInicial": 14089999.92,
-    "valorAcumulado": 14089999.92,
-    "assinatura": "2026-08-03",
-    "link": "https://pncp.gov.br/app/contratos/14126981000122/2026/71"
+    "id": "09159666000161-2-000570/2026",
+    "orgao": "MUNICIPIO DE SANTA RITA",
+    "municipio": "Santa Rita",
+    "uf": "PB",
+    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM LOCAÇÃO, INSTALAÇÃO, MANUTENÇÃO, OPERAÇÃO E DESMONTAGEM DE ESTRUTURAS DECORATIVAS, ELEMENTOS CENOGRÁFICOS E ILUMINAÇÃO NATALINA, PARA ATENDER ÀS FESTIVIDADES NATALINAS DO MUNICÍPIO DE SANTA RITA/PB.",
+    "fornecedor": "Smart City Onze Eficientizacao Energetica e Videomonitoramento Spe Ltda",
+    "cnpj": "70041758000153",
+    "valorInicial": 1500573.63,
+    "valorAcumulado": 1500573.63,
+    "assinatura": "2026-11-19",
+    "link": "https://pncp.gov.br/app/contratos/09159666000161/2026/570"
    },
    "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-07-13, 0 mês(es) antes da assinatura.",
-   "prioridade": 100
+   "detalhe": "CNPJ com início de atividade em 2026-10-29, 0 mês(es) antes da assinatura.",
+   "prioridade": 90
   },
   {
    "contrato": {
-    "id": "11503081000169-2-000052/2026",
-    "orgao": "FUNDO MUNICIPAL DE SAUDE DE SAO JOSE DO EGITO",
-    "municipio": "São José do Egito",
-    "uf": "PE",
-    "objeto": "Contratação de Empresa Especializada para prestação de Serviços Médicos Complementares, por período de 12 (doze) meses, visando atender ao Fundo Municipal de Saúde de São José do Egito/PE.",
-    "fornecedor": "PLENUM INTEGRA SERVIÇOS",
-    "cnpj": "66923908000185",
-    "valorInicial": 3000000,
-    "valorAcumulado": 0,
-    "assinatura": "2026-11-03",
-    "link": "https://pncp.gov.br/app/contratos/11503081000169/2026/52"
+    "id": "07443708000166-2-000458/2026",
+    "orgao": "MUNICIPIO DE JAGUARIBE",
+    "municipio": "Jaguaribe",
+    "uf": "CE",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS, FRIOS, PÃES POLPAS. PARA ATENDER AS NECESSIDADES DAS UNIDADES DA SECRETARIA DE SAÚDE DO MUNICÍPIO DE JAGUARIBE/CE",
+    "fornecedor": "CAMILO COMERCIAL LTDA",
+    "cnpj": "67061870000141",
+    "valorInicial": 1004932.98,
+    "valorAcumulado": 1004932.98,
+    "assinatura": "2026-10-28",
+    "link": "https://pncp.gov.br/app/contratos/07443708000166/2026/458"
    },
    "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-05-21, 5 mês(es) antes da assinatura.",
-   "prioridade": 100
-  },
-  {
-   "contrato": {
-    "id": "01612617000120-2-000001/2024",
-    "orgao": "MUNICIPIO DE CARAUBAS DO PIAUI",
-    "municipio": "Caraúbas do Piauí",
-    "uf": "PI",
-    "objeto": "EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE ENGENHARIA PARA MANUTENÇÃO PREDIAL, OBJETIVANDO ATENDER AS NECESSIDADES DO MUNICÍPIO DE CARAÚBAS DO PIAUÍ(PI).",
-    "fornecedor": "LUIZ FERNANDO F SOUSA C",
-    "cnpj": "55438241000109",
-    "valorInicial": 2748459.96,
-    "valorAcumulado": 2748459.96,
-    "assinatura": "2024-10-21",
-    "link": "https://pncp.gov.br/app/contratos/01612617000120/2024/1"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2024-06-07, 4 mês(es) antes da assinatura.",
-   "prioridade": 100
-  },
-  {
-   "contrato": {
-    "id": "11503081000169-2-000051/2026",
-    "orgao": "FUNDO MUNICIPAL DE SAUDE DE SAO JOSE DO EGITO",
-    "municipio": "São José do Egito",
-    "uf": "PE",
-    "objeto": "Contratação de Empresa Especializada para prestação de Serviços Médicos Complementares, por período de 12 (doze) meses, visando atender ao Fundo Municipal de Saúde de São José do Egito/PE.",
-    "fornecedor": "PLENUM INTEGRA SERVIÇOS",
-    "cnpj": "66851721000113",
-    "valorInicial": 2700000,
-    "valorAcumulado": 0,
-    "assinatura": "2026-11-03",
-    "link": "https://pncp.gov.br/app/contratos/11503081000169/2026/51"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-05-18, 5 mês(es) antes da assinatura.",
-   "prioridade": 100
-  },
-  {
-   "contrato": {
-    "id": "04214419000105-2-000230/2026",
-    "orgao": "MUNICIPIO DE LUIS EDUARDO MAGALHAES",
-    "municipio": "Luís Eduardo Magalhães",
-    "uf": "BA",
-    "objeto": "prestação de serviços médicos\ncontínuos e afins, que tenham habilitação para o exercício das funções\nprevistas no edital, na área de ANESTESIA, nas unidades de Saúde deste\nMunicípio.",
-    "fornecedor": "HYPNOS ANESTESIOLOGIA LTDA",
-    "cnpj": "68874524000145",
-    "valorInicial": 999000,
-    "valorAcumulado": 999000,
-    "assinatura": "2026-09-23",
-    "link": "https://pncp.gov.br/app/contratos/04214419000105/2026/230"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-08-28, 0 mês(es) antes da assinatura.",
+   "detalhe": "CNPJ com início de atividade em 2026-05-29, 4 mês(es) antes da assinatura.",
    "prioridade": 80
   },
   {
    "contrato": {
-    "id": "06554323000103-2-000013/2026",
-    "orgao": "MUNICIPIO DE ALTO LONGA",
-    "municipio": "Alto Longá",
+    "id": "01616855000104-2-000008/2026",
+    "orgao": "MUNICIPIO DE TAMBORIL DO PIAUI",
+    "municipio": "Tamboril do Piauí",
     "uf": "PI",
-    "objeto": "Aquisição de equipamentos destinados à implantação de Academias ao Ar Livre, para atender às necessidades da Secretaria Municipal de Saúde de Alto Longá - PI",
-    "fornecedor": "ACER COMERCIO LTDA",
-    "cnpj": "67804033000165",
-    "valorInicial": 942219.5,
-    "valorAcumulado": 0,
-    "assinatura": "2026-10-14",
-    "link": "https://pncp.gov.br/app/contratos/06554323000103/2026/13"
+    "objeto": "contratação de empresa especializada do ramo pertinente para a execução de serviços de manutenção mecânica preventiva e corretiva em veículos automotores pertencentes à frota da Prefeitura Municipal de Tamboril do Piauí – PI.",
+    "fornecedor": "IVAN LEONISIO DA SILVA LTDA",
+    "cnpj": "62576955000149",
+    "valorInicial": 690600,
+    "valorAcumulado": 690600,
+    "assinatura": "2025-11-18",
+    "link": "https://pncp.gov.br/app/contratos/01616855000104/2026/8"
    },
    "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-07-02, 3 mês(es) antes da assinatura.",
-   "prioridade": 79
+   "detalhe": "CNPJ com início de atividade em 2025-09-05, 2 mês(es) antes da assinatura.",
+   "prioridade": 74
   },
   {
    "contrato": {
-    "id": "09159666000161-2-000486/2026",
+    "id": "09159666000161-2-000583/2026",
     "orgao": "MUNICIPIO DE SANTA RITA",
     "municipio": "Santa Rita",
     "uf": "PB",
-    "objeto": "Aquisição de Brinquedos para Distribuição Gratuita, para atender as demandas da Secretaria Municipal de\r\nDesenvolvimento Social de Santa Rita, PB",
+    "objeto": "AQUISIÇÃO DE BRINQUEDOS PARA DISTRIBUIÇÃO GRATUITA, PARA ATENDER AS DEMANDAS DA SECRETARIA MUNICIPAL DE DESENVOLVIMENTO SOCIAL DE SANTA RITA, PB",
     "fornecedor": "MIXX DISTRIBUIDORA",
     "cnpj": "68933958000179",
     "valorInicial": 611250,
     "valorAcumulado": 0,
-    "assinatura": "2026-10-22",
-    "link": "https://pncp.gov.br/app/contratos/09159666000161/2026/486"
+    "assinatura": "2026-12-10",
+    "link": "https://pncp.gov.br/app/contratos/09159666000161/2026/583"
    },
    "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-09-02, 1 mês(es) antes da assinatura.",
+   "detalhe": "CNPJ com início de atividade em 2026-09-02, 3 mês(es) antes da assinatura.",
    "prioridade": 72
   },
   {
    "contrato": {
-    "id": "01613860000163-2-000006/2025",
-    "orgao": "MUNICIPIO DE ARACOIABA",
-    "municipio": "Araçoiaba",
-    "uf": "PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL AQUISIÇÃO DE MATERIAL DE HIGIENE E LIMPEZA, DE FORMA PARCELADA, CONFORME A NECESSIDADE, DESTINADO A ATENDER AS DEMANDAS DAS DIVERSAS SECRETARIAS E ÓRGÃOS DA ADMINISTRAÇÃO PÚBLICA DO MUNICÍPIO DE ARAÇOIABA/ PE, CONFORME ESPECIFICAÇÕES, QUANTIDADES E CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA, PARTE INTEGRANTE DESTE EDITAL.",
-    "fornecedor": "META COMERCIO E SERVIÇOS LTDA",
-    "cnpj": "60835051000165",
-    "valorInicial": 567725.15,
-    "valorAcumulado": 567725.15,
-    "assinatura": "2025-10-21",
-    "link": "https://pncp.gov.br/app/contratos/01613860000163/2025/6"
+    "id": "11457534000168-2-000045/2026",
+    "orgao": "FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE CANARANA",
+    "municipio": "Canarana",
+    "uf": "BA",
+    "objeto": "prestação de serviços médicos, multiprofissionais de saúde, a serem executados conforme demanda, destinados ao atendimento das necessidades da Secretaria Municipal de Saúde de Canarana/Ba.",
+    "fornecedor": "ELEN ALVES DE SOUZA SERVICOS MEDICOS LTDA",
+    "cnpj": "67851123000107",
+    "valorInicial": 571200,
+    "valorAcumulado": 571200,
+    "assinatura": "2026-12-16",
+    "link": "https://pncp.gov.br/app/contratos/11457534000168/2026/45"
    },
    "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2025-05-14, 5 mês(es) antes da assinatura.",
+   "detalhe": "CNPJ com início de atividade em 2026-07-01, 5 mês(es) antes da assinatura.",
    "prioridade": 71
   },
   {
    "contrato": {
-    "id": "13658158000103-2-000120/2026",
-    "orgao": "MUNICIPIO DE ARATACA",
-    "municipio": "Arataca",
-    "uf": "BA",
-    "objeto": "AQUISICAO DE MATERIAIS DIDATICOS E DE EXPEDIENTE.",
-    "fornecedor": "JND COMERCIAL LTDA",
-    "cnpj": "66660731000171",
-    "valorInicial": 472427.14,
-    "valorAcumulado": 472427.14,
-    "assinatura": "2026-10-13",
-    "link": "https://pncp.gov.br/app/contratos/13658158000103/2026/120"
+    "id": "24513574000121-2-000788/2024",
+    "orgao": "FUNDO MUNICIPAL DE SAUDE DE CAMPINA GRANDE",
+    "municipio": "Campina Grande",
+    "uf": "PB",
+    "objeto": "O contratado prestara aos habitantes do municipio de Campina E Grande -PB, servicos na area de saude publica para atendimento de urgencia e emergencia, de forma complementar, em regime de atendimentos ambulatoriais, cirurgias, pareceres medicos, plantoes presenciais e/ou sobreaviso, visitas clinicas para pessoa fisica e juridica nas zonas urbana e rural do municipio de Campina Grande - PB.",
+    "fornecedor": "pablo bernardo mouzinho",
+    "cnpj": "53300253000147",
+    "valorInicial": 450000,
+    "valorAcumulado": 450000,
+    "assinatura": "2024-05-16",
+    "link": "https://pncp.gov.br/app/contratos/24513574000121/2024/788"
    },
    "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-05-07, 5 mês(es) antes da assinatura.",
+   "detalhe": "CNPJ com início de atividade em 2023-12-26, 4 mês(es) antes da assinatura.",
    "prioridade": 69
   },
   {
    "contrato": {
-    "id": "13670658000152-2-000384/2026",
-    "orgao": "MUNICIPIO DE BARRA DA ESTIVA",
-    "municipio": "Barra da Estiva",
-    "uf": "BA",
-    "objeto": "Contratação de serviços técnicos especializados de auditoria e consultoria tributária visando a identificação de créditos fiscais/tributários e a recuperação retroativa de valores não prescritos perante o(s) ente(s) devedor(es), incluindo o levantamento de dados, enquadramento legal e operacionalização direta na restituição/ compensação de valores, em favor do Município de Barra da Estiva/BA.",
-    "fornecedor": "CGD ANALYTICS LTDA",
-    "cnpj": "66616340000150",
-    "valorInicial": 391237.75,
-    "valorAcumulado": 391237.75,
-    "assinatura": "2026-11-03",
-    "link": "https://pncp.gov.br/app/contratos/13670658000152/2026/384"
+    "id": "11097250000108-2-000128/2026",
+    "orgao": "MUNICIPIO DE LAGOA DO ITAENGA",
+    "municipio": "Lagoa de Itaenga",
+    "uf": "PE",
+    "objeto": "Contratação de empresa especializada no fornecimento de Gêneros Alimentícios para atender as necessidades das Cozinhas Comunitárias e do Serviço de Convivência e Fortalecimento de Vínculos da Secretaria de Promoção Social e Direitos Humanos do município de Lagoa de Itaenga – PE",
+    "fornecedor": "PREMIUM DISTRIBUIDORA ATACADISTA LTDA",
+    "cnpj": "62544331000140",
+    "valorInicial": 443547.92,
+    "valorAcumulado": 443547.92,
+    "assinatura": "2026-01-14",
+    "link": "https://pncp.gov.br/app/contratos/11097250000108/2026/128"
    },
    "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-05-05, 5 mês(es) antes da assinatura.",
+   "detalhe": "CNPJ com início de atividade em 2025-09-03, 4 mês(es) antes da assinatura.",
+   "prioridade": 69
+  },
+  {
+   "contrato": {
+    "id": "11097250000108-2-000137/2026",
+    "orgao": "MUNICIPIO DE LAGOA DO ITAENGA",
+    "municipio": "Lagoa de Itaenga",
+    "uf": "PE",
+    "objeto": "Contratação de empresa especializada em fornecimento de Gêneros Alimentícios para atender as necessidades da Unidade Mista Josefa Cavalcanti de Petribú e do Centro de Atenção Psicossocial (CAPS) da Secretaria de Saúde do Município de Lagoa de Itaenga - PE",
+    "fornecedor": "PREMIUM DISTRIBUIDORA ATACADISTA LTDA",
+    "cnpj": "62544331000140",
+    "valorInicial": 402900.64,
+    "valorAcumulado": 402900.64,
+    "assinatura": "2026-01-27",
+    "link": "https://pncp.gov.br/app/contratos/11097250000108/2026/137"
+   },
+   "regra": "empresa-recente",
+   "detalhe": "CNPJ com início de atividade em 2025-09-03, 4 mês(es) antes da assinatura.",
    "prioridade": 68
   },
   {
    "contrato": {
-    "id": "01612342000125-2-000089/2026",
-    "orgao": "MUNICIPIO DE CENTRAL DO MARANHAO",
-    "municipio": "Central do Maranhão",
-    "uf": "MA",
-    "objeto": "14/2026-SRP, Processo Administrativo n° 31/2026, do tipo MENOR PREÇO POR ITEM, tendo por objeto o Registro de Preço para Eventual e Futura Contratação de empresa para prestação de serviços de organização, produção e realização de eventos no Município de Central do Maranhão – MA",
-    "fornecedor": "REYLAN C RIBEIRO DA SILVA LTDA",
-    "cnpj": "67774200000172",
-    "valorInicial": 376219,
-    "valorAcumulado": 376219,
-    "assinatura": "2026-11-04",
-    "link": "https://pncp.gov.br/app/contratos/01612342000125/2026/89"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-07-01, 4 mês(es) antes da assinatura.",
-   "prioridade": 68
-  },
-  {
-   "contrato": {
-    "id": "13858907000138-2-000161/2026",
-    "orgao": "MUNICIPIO DE PLANALTO",
-    "municipio": "Planalto",
+    "id": "14217368000110-2-000041/2026",
+    "orgao": "MUNICIPIO DE SANTA BRIGIDA",
+    "municipio": "Santa Brígida",
     "uf": "BA",
-    "objeto": "O presente termo tern como objeto a prestação de serviços pela CON PRATADA, em caráter complementar ao Sistema Único de Saúde — SUS, conforme o Edital de Credenciamento n° 007/2026\r\n— FMS, o Termo de Referência (Anexo II) e demais anexos: Médico Plantonista 12h (Segundo à Sexta), Plantão Médico em Hospital Geral Durante 12 horas (Sábado e domingo), Plantão médico Hospital Geral, durante 24 horas (Segunda a SextaFeira), Plantão Médico em Hospital Geral Durante 24\r\nhoras (Sábado e Domingo, Plantão Médico em Hospital Geral durante 12 horas em Feriados Nacionais e Natal e Réveillon, Plantão Hospitalar — Atendimento de Urgência e Emergência Durante 24 Horas nos Períodos de Natal. e Réveillon",
-    "fornecedor": "PESSOA PIRES SERVIÇOS MÉDICOS LTDA",
-    "cnpj": "67748956000147",
-    "valorInicial": 327400,
-    "valorAcumulado": 327400,
-    "assinatura": "2026-09-09",
-    "link": "https://pncp.gov.br/app/contratos/13858907000138/2026/161"
+    "objeto": "AQUISIÇÃO DE EQUIPAMENTOS E MATERIAIS DE\r\nINFORMÁTICA, PARA ATENDER AS NECESSIDADES DO CENTRO ÍNIBGRADO DE EDUCAÇÃO E\r\nTECNOLOGÍÂ ~ CIET, DANDO SUPORTE A SECRETARIA MUNICIPAL DE EDUCAÇÃO",
+    "fornecedor": "CLUBE DE COMPRAS LTDA",
+    "cnpj": "65842900000121",
+    "valorInicial": 367502.96,
+    "valorAcumulado": 367502.96,
+    "assinatura": "2026-06-01",
+    "link": "https://pncp.gov.br/app/contratos/14217368000110/2026/41"
    },
    "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-06-30, 2 mês(es) antes da assinatura.",
+   "detalhe": "CNPJ com início de atividade em 2026-03-20, 2 mês(es) antes da assinatura.",
    "prioridade": 67
   },
   {
    "contrato": {
-    "id": "13858907000138-2-000162/2026",
-    "orgao": "MUNICIPIO DE PLANALTO",
-    "municipio": "Planalto",
+    "id": "13884527000178-2-000012/2026",
+    "orgao": "FUNDO MUNICIPAL DE SAUDE DE MADRE DE DEUS",
+    "municipio": "Madre de Deus",
     "uf": "BA",
-    "objeto": "presente termo tem como objeto a prestação de serviços pela CONTRATADA, em caráter\r\ncomplementar ao Sistema Único de Saúde — SUS, conforme o Edital de Credenciarnento n° 007/2026\r\n— FMS, o Termo de Referência (Anexo 11) e demais anexos Médico Plantonista 12h (Segundo à Sexta), Plantão Médico em Hospital Geral Durante 12 horas (Sábado e domingo), Plantão médico Hospital Geral, durante 24 horas (Segunda a Sexta-feira), Plantão Médico em Hospital Geral Durante 24 horas (Sábado e Domingo), Plantão Médico em Hospital Geral durante 12 horas em Feriados Nacionais e Natal e Réveillon",
-    "fornecedor": "NORONHA SANTOS SERVIÇOS íi1ÉDICOS LT DA",
-    "cnpj": "67909148000114",
-    "valorInicial": 327400,
-    "valorAcumulado": 327400,
-    "assinatura": "2026-09-09",
-    "link": "https://pncp.gov.br/app/contratos/13858907000138/2026/162"
+    "objeto": "Solicitação de estudo de impacto acerca da viabilidade da realização do credenciamento para prestação de serviços de assistência á saúde ,  estimativa do impacto orçamentário - financeiro no exercício em que deva entrar em vigor e nos dois subsequentes ; declaração do ordenador da despesa de que o aumento tem adequação orçamentaria e financeira com a lei orçamentária anual e compatibilidade com o plano plurianual e com a  lei de diretrizes orçamentárias",
+    "fornecedor": "ELVIS PAIM SERVICOS MEDICOS LTDA",
+    "cnpj": "69377228000100",
+    "valorInicial": 325000.08,
+    "valorAcumulado": 325000.08,
+    "assinatura": "2026-11-17",
+    "link": "https://pncp.gov.br/app/contratos/13884527000178/2026/12"
    },
    "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-07-08, 2 mês(es) antes da assinatura.",
+   "detalhe": "CNPJ com início de atividade em 2026-09-24, 1 mês(es) antes da assinatura.",
    "prioridade": 67
   },
   {
    "contrato": {
-    "id": "24513574000121-2-000781/2024",
-    "orgao": "FUNDO MUNICIPAL DE SAUDE DE CAMPINA GRANDE",
-    "municipio": "Campina Grande",
-    "uf": "PB",
-    "objeto": "O contratado prestara aos habitantes do municipio de Campina Grande -PB, servicos na area de saude publica para atendimento de urgencia e emergencia, de forma complementar, em regime de atendimentos ambulatoriais, cirurgias, pareceres medicos, plantoes presenciais e/ou sobreaviso, visitas clinicas para pessoa fisica e juridica nas zonas urbana e rural do municipio de Campina Grande - PB.",
-    "fornecedor": "noronha servicos medicos ltda",
-    "cnpj": "55951423000189",
-    "valorInicial": 288000,
-    "valorAcumulado": 288000,
-    "assinatura": "2024-11-04",
-    "link": "https://pncp.gov.br/app/contratos/24513574000121/2024/781"
+    "id": "08077265000108-2-000044/2025",
+    "orgao": "MUNICIPIO DE AREIA BRANCA",
+    "municipio": "Areia Branca",
+    "uf": "RN",
+    "objeto": "Serviço de Hospedagem para Atender as Necessidades das Secretarias Municipais da Prefeitura Municipal de Areia Branca/RN",
+    "fornecedor": "HOTEL SERRANO AREIA BRANCA LTDA",
+    "cnpj": "63696871000101",
+    "valorInicial": 320438,
+    "valorAcumulado": 0,
+    "assinatura": "2025-12-30",
+    "link": "https://pncp.gov.br/app/contratos/08077265000108/2025/44"
    },
    "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2024-07-16, 3 mês(es) antes da assinatura.",
+   "detalhe": "CNPJ com início de atividade em 2025-11-17, 1 mês(es) antes da assinatura.",
    "prioridade": 66
   },
   {
    "contrato": {
-    "id": "24513574000121-2-000782/2024",
-    "orgao": "FUNDO MUNICIPAL DE SAUDE DE CAMPINA GRANDE",
-    "municipio": "Campina Grande",
-    "uf": "PB",
-    "objeto": "O contratado prestara aos habitantes do municipio de Campina g Grande -PB, servicos na area de saude publica para atendimento de urgencia e emergencia, de .(5 forma complementar, em regime de atendimentos ambulatoriais, cirurgias, pareceres medicos, plantoes presenciais e/ou sobreaviso, visitas clinicas para pessoa fisica e juridica nas zonas urbana ,(2, - e rural do municipio de Campina Grande - PB",
-    "fornecedor": "rodrigo j b freire",
-    "cnpj": "55942764000198",
-    "valorInicial": 288000,
-    "valorAcumulado": 288000,
-    "assinatura": "2024-11-04",
-    "link": "https://pncp.gov.br/app/contratos/24513574000121/2024/782"
+    "id": "13982608000100-2-000084/2026",
+    "orgao": "MUNICIPIO DE CANDIBA",
+    "municipio": "Candiba",
+    "uf": "BA",
+    "objeto": "Prestação de serviços médicos de Plantões no Hospital Municipal de Candiba e Atendimentos nas Unidades Básicas de Saúde – UBS, da Rede Própria de Atenção à Saúde, deste município de Candiba, Estado da Bahia.",
+    "fornecedor": "D. VITOR COSTA DA SILVA LTDA",
+    "cnpj": "70078788000134",
+    "valorInicial": 315000,
+    "valorAcumulado": 315000,
+    "assinatura": "2026-11-19",
+    "link": "https://pncp.gov.br/app/contratos/13982608000100/2026/84"
    },
    "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2024-07-16, 3 mês(es) antes da assinatura.",
+   "detalhe": "CNPJ com início de atividade em 2026-11-10, 0 mês(es) antes da assinatura.",
    "prioridade": 66
   },
   {
    "contrato": {
-    "id": "24513574000121-2-000783/2024",
-    "orgao": "FUNDO MUNICIPAL DE SAUDE DE CAMPINA GRANDE",
-    "municipio": "Campina Grande",
-    "uf": "PB",
-    "objeto": "O contratado prestara aos habitantes do municipio de Campina Grande -PB, servicos na area de saude publica para atendimento de urgencia e emergencia, de forma complementar, em regime de atendimentos ambulatoriais, cirurgias, pareceres medicos, plantoes presenciais e/ou sobreaviso, visitas clinicas para pessoa fisica e juridica nas zonas urbana e rural do municipio de Campina Grande - PB. ",
-    "fornecedor": "gustavo arlen de freitas viana servicos medicos ltda",
-    "cnpj": "55226956000106",
-    "valorInicial": 288000,
-    "valorAcumulado": 288000,
-    "assinatura": "2024-11-04",
-    "link": "https://pncp.gov.br/app/contratos/24513574000121/2024/783"
+    "id": "06554158000190-2-000016/2026",
+    "orgao": "MUNICIPIO DE FLORES DO PIAUI",
+    "municipio": "Flores do Piauí",
+    "uf": "PI",
+    "objeto": "[LICITANET] - Contratação de empresa especializada para prestação de serviços de locação de máquina pesada para atender as necessidades do Município de Flores do Piauí - PI, de acordo com as especificações técnicas, quantidades e exigências estabelecidas neste instrumento e seus anexos.",
+    "fornecedor": "PROJECON ENGENHARIA LTDA",
+    "cnpj": "67553540000173",
+    "valorInicial": 300000,
+    "valorAcumulado": 0,
+    "assinatura": "2026-11-10",
+    "link": "https://pncp.gov.br/app/contratos/06554158000190/2026/16"
    },
    "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2024-05-22, 5 mês(es) antes da assinatura.",
+   "detalhe": "CNPJ com início de atividade em 2026-06-18, 4 mês(es) antes da assinatura.",
    "prioridade": 66
   },
   {
    "contrato": {
-    "id": "13927801000572-2-000071/2026",
+    "id": "13701966000106-2-000153/2026",
+    "orgao": "MUNICIPIO DE ITAGIBA",
+    "municipio": "Itagibá",
+    "uf": "BA",
+    "objeto": "1.1.  Constitui o objeto do presente contrato, a prestação de SERVIÇOS MÉDICOS, NA MODALIDADE DE PLANTÕES MÉDICOS PRESENCIAIS, DESTINADOS AO ATENDIMENTO DOS USUÁRIOS DO PRONTO ATENDIMENTO – PA 24 HORAS, UNIDADE INTEGRANTE DA REDE MUNICIPAL DE ATENÇÃO À SAÚDE DO MUNICÍPIO DE ITAGIBÁ–BA.\r\n1.2. Vinculando-se e obedecendo-se as condições oferecidas na Proposta referente no Credenciamento nº 005/2026, e Processo Administrativo nº 106/2026 que independente de transcrição integra este instrumento",
+    "fornecedor": "JESSICA PEREIRA DA SILVA LTDA",
+    "cnpj": "69312204000164",
+    "valorInicial": 294000,
+    "valorAcumulado": 294000,
+    "assinatura": "2026-12-17",
+    "link": "https://pncp.gov.br/app/contratos/13701966000106/2026/153"
+   },
+   "regra": "empresa-recente",
+   "detalhe": "CNPJ com início de atividade em 2026-09-23, 2 mês(es) antes da assinatura.",
+   "prioridade": 66
+  },
+  {
+   "contrato": {
+    "id": "13694138000180-2-000172/2026",
+    "orgao": "MUNICIPIO DE CONDEUBA",
+    "municipio": "Condeúba",
+    "uf": "BA",
+    "objeto": "Prestação de serviços profissionais na área da saúde, como Médico Plantonista 24h.",
+    "fornecedor": "E&M MEDICINA E SAUDE",
+    "cnpj": "69116761000100",
+    "valorInicial": 291600,
+    "valorAcumulado": 291600,
+    "assinatura": "2026-12-08",
+    "link": "https://pncp.gov.br/app/contratos/13694138000180/2026/172"
+   },
+   "regra": "empresa-recente",
+   "detalhe": "CNPJ com início de atividade em 2026-09-10, 2 mês(es) antes da assinatura.",
+   "prioridade": 66
+  },
+  {
+   "contrato": {
+    "id": "24513574000121-2-000787/2024",
+    "orgao": "FUNDO MUNICIPAL DE SAUDE DE CAMPINA GRANDE",
+    "municipio": "Campina Grande",
+    "uf": "PB",
+    "objeto": "O contratado prestara aos habitantes do municipio de Campina Grande -PB, servicos na area de saude publica para atendimento de urgencia e emergencia, de forma complementar, em regime de atendimentos ambulatoriais, cirurgias, pareceres medicos, 2 plantoes presenciais e/ou sobreaviso, visitas clinicas para pessoa fisica e juridica nas zonas urbana e rural do municipio de Campina Grande - PB. ",
+    "fornecedor": "rayan de freitas souza servicos medicos ltda",
+    "cnpj": "57487819000142",
+    "valorInicial": 288000,
+    "valorAcumulado": 288000,
+    "assinatura": "2024-12-20",
+    "link": "https://pncp.gov.br/app/contratos/24513574000121/2024/787"
+   },
+   "regra": "empresa-recente",
+   "detalhe": "CNPJ com início de atividade em 2024-09-30, 2 mês(es) antes da assinatura.",
+   "prioridade": 66
+  },
+  {
+   "contrato": {
+    "id": "13693122000152-2-000575/2026",
+    "orgao": "MUNICIPIO DE CASTRO ALVES",
+    "municipio": "Castro Alves",
+    "uf": "BA",
+    "objeto": "CONTRATAÇÃO PARA LOCAÇÃO DE VEÍCULO COM SONORIZAÇÃO E PALCO MÓVEL OU FIXO PARA ATENDER ÀS NECESSIDADES DAS SECRETARIAS DO MUNICÍPIO DE CASTRO ALVES-BA",
+    "fornecedor": "REVOADA EVENTOS LTDA",
+    "cnpj": "66610644000100",
+    "valorInicial": 280500,
+    "valorAcumulado": 280500,
+    "assinatura": "2026-09-09",
+    "link": "https://pncp.gov.br/app/contratos/13693122000152/2026/575"
+   },
+   "regra": "empresa-recente",
+   "detalhe": "CNPJ com início de atividade em 2026-05-04, 4 mês(es) antes da assinatura.",
+   "prioridade": 66
+  },
+  {
+   "contrato": {
+    "id": "13675681000130-2-000111/2026",
+    "orgao": "MUNICIPIO DE PIATA",
+    "municipio": "Piatã",
+    "uf": "BA",
+    "objeto": "Destina-se a contratação de serviços técnicos especializados na área de serviços médicos ( Clinico Geral) em atendimento de plantão de 24horas, conforme escala de trabalhos nos finais de semana e feriados determinados pelo Fundo Municipal de Saúde e/ou Hospital Municipal Dr: Hélio Macêdo Araújo, neste município de Patã, (item 01); Prestação de Serviços Médicos (clinico geral) em atendimento de plantão 24 horas, conforme escala de trabalhos de segunda a sexta feira determinados pelo Fundo Municipal de Saúde e/ou Hospital Municipal DR. Hélio Macedo Araújo, nesta município de Piatã, (item 02); e para prestação de Serviços Médicos (clinico Geral) em regime de sobreaviso para atendimento presencial ou acompanhamento de pacientes regulados ou transferidos para Unidade de Saúde ( fora do município de Piatã), podendo ser acionado conforme necessidade, neste município de Piatã, estado da Bahia(item03), conforme proposta de preços apresentada, observadas as especificações e condições dos serviços de acordo com o termo de referencia",
+    "fornecedor": "iSABELA OLIVEIRA SERVIÇOS MÉDICOS ESPECIALIZADOS LTDA",
+    "cnpj": "67510942000190",
+    "valorInicial": 259200,
+    "valorAcumulado": 259200,
+    "assinatura": "2026-10-12",
+    "link": "https://pncp.gov.br/app/contratos/13675681000130/2026/111"
+   },
+   "regra": "empresa-recente",
+   "detalhe": "CNPJ com início de atividade em 2026-06-15, 3 mês(es) antes da assinatura.",
+   "prioridade": 65
+  },
+  {
+   "contrato": {
+    "id": "11097250000108-2-000119/2026",
+    "orgao": "MUNICIPIO DE LAGOA DO ITAENGA",
+    "municipio": "Lagoa de Itaenga",
+    "uf": "PE",
+    "objeto": "contratação de Aquisição de gênero alimentício para manutenção do programa de alimentação escola, deste município de Lagoa de Itaenga – PE",
+    "fornecedor": "PREMIUM DISTRIBUIDORA ATACADISTA LTDA",
+    "cnpj": "62544331000140",
+    "valorInicial": 256672,
+    "valorAcumulado": 256672,
+    "assinatura": "2026-01-08",
+    "link": "https://pncp.gov.br/app/contratos/11097250000108/2026/119"
+   },
+   "regra": "empresa-recente",
+   "detalhe": "CNPJ com início de atividade em 2025-09-03, 4 mês(es) antes da assinatura.",
+   "prioridade": 65
+  },
+  {
+   "contrato": {
+    "id": "13927801000572-2-000082/2026",
     "orgao": "MUNICIPIO DE SALVADOR",
     "municipio": "Salvador",
     "uf": "BA",
     "objeto": "PRESTAÇÃO DE SERVIÇOS MÉDICOS, NAS CATEGORIAS DE MÉDICO GENERALISTA E MÉDICO GENERALISTA COM EXPERIÊNCIA EM SAÚDE MENTAL, PARA ATENDER ÀS NECESSIDADES DA REDE DE ATENÇÃO À SAÚDE – RAS, DE MODO COMPLEMENTAR, ÀS NECESSIDADES DAS UNIDADES DE SAÚDE NO ÂMBITO DA ATENÇÃO PRIMÁRIA À SAÚDE E DA REDE DE ATENÇÃO PSICOSSOCIAL, VINCULADAS À SECRETARIA MUNICIPAL DA SAÚDE DO SALVADOR.",
-    "fornecedor": "MALU BAPO MED LTDA",
-    "cnpj": "67966711000196",
+    "fornecedor": "FERNANDA SAMPAIO NOVAES SERVIÇOS MÉDICOS LTDA",
+    "cnpj": "68147445000132",
     "valorInicial": 221805.57,
     "valorAcumulado": 221805.57,
-    "assinatura": "2026-10-26",
-    "link": "https://pncp.gov.br/app/contratos/13927801000572/2026/71"
+    "assinatura": "2026-11-13",
+    "link": "https://pncp.gov.br/app/contratos/13927801000572/2026/82"
    },
    "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-07-06, 3 mês(es) antes da assinatura.",
+   "detalhe": "CNPJ com início de atividade em 2026-07-21, 3 mês(es) antes da assinatura.",
    "prioridade": 64
   },
   {
    "contrato": {
-    "id": "13927801000572-2-000072/2026",
-    "orgao": "MUNICIPIO DE SALVADOR",
-    "municipio": "Salvador",
+    "id": "11040904000167-2-000299/2026",
+    "orgao": "MUNICIPIO DE OURICURI",
+    "municipio": "Ouricuri",
+    "uf": "PE",
+    "objeto": "CREDENCIAMENTO DE EMPRESAS ESPECIALIZADAS NA PRESTAÇÃO DE SERVIÇOS MÉDICOS DE AUDITORIA MÉDICA DOCUMENTAL, HOMOLOGAÇÃO E VALIDAÇÃO DE ATESTADOS DE AFASTAMENTO E LICENÇAS MÉDICAS APRESENTADOS PELOS SERVIDORES PÚBLICOS, ANÁLISE DE PRONTUÁRIOS PERICIAIS, EMISSÃO DE PARECERES TÉCNICOS CONCLUSIVOS, CONFERÊNCIA DO NEXO CAUSAL E ORIENTAÇÃO TÉCNICA À EQUIPE DE RECURSOS HUMANOS, PARA ATENDIMENTO ÀS NECESSIDADES DE TODAS AS SECRETARIAS DO MUNICÍPIO DE OURICURI/PE, SOB A GESTÃO DA SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO",
+    "fornecedor": "FJMEDLTDA",
+    "cnpj": "69028163000189",
+    "valorInicial": 221785.2,
+    "valorAcumulado": 221785.2,
+    "assinatura": "2026-11-18",
+    "link": "https://pncp.gov.br/app/contratos/11040904000167/2026/299"
+   },
+   "regra": "empresa-recente",
+   "detalhe": "CNPJ com início de atividade em 2026-09-09, 2 mês(es) antes da assinatura.",
+   "prioridade": 64
+  },
+  {
+   "contrato": {
+    "id": "06553838000199-2-000026/2026",
+    "orgao": "MUNICIPIO DE SAO JOSE DO PIAUI",
+    "municipio": "São José do Piauí",
+    "uf": "PI",
+    "objeto": "a contratação de empresa especializada para o fornecimento parcelado de equipamentos, materiais e acessórios tecnológicos, destinados à Prefeitura Municipal e às Secretarias do Município de São José do Piauí–PI, conforme especificações constantes no Termo de Referência, de acordo com a necessidade da Administração, restrito aos itens integrantes do Lote I - Aquisição de acessórios de informática e afins",
+    "fornecedor": "LENILTON C DE MOURA LTD",
+    "cnpj": "68423539000197",
+    "valorInicial": 215299.99,
+    "valorAcumulado": 215299.99,
+    "assinatura": "2026-12-07",
+    "link": "https://pncp.gov.br/app/contratos/06553838000199/2026/26"
+   },
+   "regra": "empresa-recente",
+   "detalhe": "CNPJ com início de atividade em 2026-08-06, 4 mês(es) antes da assinatura.",
+   "prioridade": 64
+  },
+  {
+   "contrato": {
+    "id": "14222574000119-2-000041/2026",
+    "orgao": "MUNICIPIO DE CONCEICAO DO JACUIPE",
+    "municipio": "Conceição do Jacuípe",
     "uf": "BA",
-    "objeto": "PRESTAÇÃO DE SERVIÇOS MÉDICOS, NAS CATEGORIAS DE MÉDICO GENERALISTA E MÉDICO GENERALISTA COM EXPERIÊNCIA EM SAÚDE MENTAL, PARA ATENDER ÀS NECESSIDADES DA REDE DE ATENÇÃO À SAÚDE – RAS, DE MODO COMPLEMENTAR, ÀS NECESSIDADES DAS UNIDADES DE SAÚDE NO ÂMBITO DA ATENÇÃO PRIMÁRIA À SAÚDE E DA REDE DE ATENÇÃO PSICOSSOCIAL, VINCULADAS À SECRETARIA MUNICIPAL DA SAÚDE DO SALVADOR.",
-    "fornecedor": "SCHULZE MEDICINA LTDA",
-    "cnpj": "69091327000112",
-    "valorInicial": 221805.57,
-    "valorAcumulado": 221805.57,
-    "assinatura": "2026-10-26",
-    "link": "https://pncp.gov.br/app/contratos/13927801000572/2026/72"
+    "objeto": "[LICITANET] - [LICITANET] - Contratação de empresa para prestação de serviços técnicos especializados de treinamento e aperfeiçoamento de pessoal, atendendo as necessidades do Município de Conceição do Jacuípe – BA.",
+    "fornecedor": "MISLANE SOUZA PSICOLOGIA LTDA",
+    "cnpj": "69287244000101",
+    "valorInicial": 213017.76,
+    "valorAcumulado": 0,
+    "assinatura": "2026-10-16",
+    "link": "https://pncp.gov.br/app/contratos/14222574000119/2026/41"
    },
    "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-09-09, 1 mês(es) antes da assinatura.",
+   "detalhe": "CNPJ com início de atividade em 2026-09-22, 0 mês(es) antes da assinatura.",
    "prioridade": 64
   },
   {
    "contrato": {
-    "id": "06115307000114-2-000401/2026",
-    "orgao": "MUNICIPIO DE TIMON",
-    "municipio": "Timon",
-    "uf": "MA",
-    "objeto": "Aquisicao de 15 (quinze) motocicletas novas, zero quilometro, destinadas a premiacao da campanha  IPTU Premiado 2026.",
-    "fornecedor": "motok comercio de motos servicos e pecas ltda",
-    "cnpj": "66522167000120",
-    "valorInicial": 206850,
-    "valorAcumulado": 206850,
+    "id": "14105209000124-2-000156/2026",
+    "orgao": "MUNICIPIO DE CARINHANHA",
+    "municipio": "Carinhanha",
+    "uf": "BA",
+    "objeto": "O objeto deste contrato é habilitar e credenciar pessoas jurídicas para a prestação de serviços médicos no município de Carinhanha-Bahia.",
+    "fornecedor": "A. CLARA LELIS SERVICOS MEDICOS LTDA",
+    "cnpj": "68287930000101",
+    "valorInicial": 207000,
+    "valorAcumulado": 207000,
+    "assinatura": "2026-11-24",
+    "link": "https://pncp.gov.br/app/contratos/14105209000124/2026/156"
+   },
+   "regra": "empresa-recente",
+   "detalhe": "CNPJ com início de atividade em 2026-07-30, 3 mês(es) antes da assinatura.",
+   "prioridade": 64
+  },
+  {
+   "contrato": {
+    "id": "13654454000128-2-000145/2026",
+    "orgao": "MUNICIPIO DE FORMOSA DO RIO PRETO",
+    "municipio": "Formosa do Rio Preto",
+    "uf": "BA",
+    "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS (CLÍNICAS, CONSULTÓRIOS, LABORATÓRIOS, SERVIÇOS DE DIAGNÓSTICO POR IMAGEM E DEMAIS ESTABELECIMENTOS DE SAÚDE) E PESSOAS FÍSICAS (PROFISSIONAIS LEGALMENTE HABILITADOS), VISANDO À PRESTAÇÃO DE SERVIÇOS ESPECIALIZADOS E COMPLEMENTARES NA ÁREA DA SAÚDE, DESTINADOS AO ATENDIMENTO DAS DEMANDAS DA SECRETARIA MUNICIPAL DE SAÚDE DE FORMOSA DO RIO PRETO/BA.",
+    "fornecedor": "VANDERLEI ALEXANDRINO GOMES NEVES NETO LTDA",
+    "cnpj": "68432998000137",
+    "valorInicial": 198000,
+    "valorAcumulado": 198000,
+    "assinatura": "2026-10-20",
+    "link": "https://pncp.gov.br/app/contratos/13654454000128/2026/145"
+   },
+   "regra": "empresa-recente",
+   "detalhe": "CNPJ com início de atividade em 2026-08-05, 2 mês(es) antes da assinatura.",
+   "prioridade": 64
+  },
+  {
+   "contrato": {
+    "id": "14126981000122-2-000001/2023",
+    "orgao": "MUNICIPIO DE ENTRE RIOS",
+    "municipio": "Entre Rios",
+    "uf": "BA",
+    "objeto": "PRESTAÇÃO DE SERVIÇOS MÉDICOS NO HOSPITAL MUNICIPAL DE ENTRE RIOS, NO PRONTO ATENDIMENTO DE PORTO DE SAUIPE, SUBAÚMA, UNIDADES BÁSICAS DE SAÚDE, ATENDIMENTO DE CONSULTAS MÉDICAS ESPECIALIZADAS PARA ATENDIMENTO AMBULATORIAL MUNICIPAL E CENTRO DE ATENÇÃO PSICOSSOCIAL, VINCULADAS À SECRETARIA MUNICIPAL DE SAÚDE DE ENTRE RIOS – BA, NAS ESPECIALIDADES RELACIONADAS NESTE EDITAL.",
+    "fornecedor": "OLIVEIRA PARTICIPAÇÕES, SAÚDE E EDUCAÇÃO LTDA-ME",
+    "cnpj": "63525478000155",
+    "valorInicial": 172800,
+    "valorAcumulado": 172800,
+    "assinatura": "2026-01-20",
+    "link": "https://pncp.gov.br/app/contratos/14126981000122/2023/1"
+   },
+   "regra": "empresa-recente",
+   "detalhe": "CNPJ com início de atividade em 2025-11-05, 2 mês(es) antes da assinatura.",
+   "prioridade": 63
+  },
+  {
+   "contrato": {
+    "id": "13658158000103-2-000127/2026",
+    "orgao": "MUNICIPIO DE ARATACA",
+    "municipio": "Arataca",
+    "uf": "BA",
+    "objeto": "CONTRATACAO DE PESSOAS FISICAS E OU JURIDICAS PARA ATUACAO NA AREA DE SAUDE PUBLICA (MEDICOS, ENFERMEIROS, ODONTOLOGOS, EXAMES LABORATORIAIS, PROTESES DENTARIAS, E OUTROS), VISANDO A PRESTACAO DE SERVICOS NAS UNIDADES DE SAUDE DO MUNICIPIO.",
+    "fornecedor": "RJ SERVMED SERVICOS MEDICOS LTDA",
+    "cnpj": "67570743000178",
+    "valorInicial": 172800,
+    "valorAcumulado": 172800,
+    "assinatura": "2026-11-16",
+    "link": "https://pncp.gov.br/app/contratos/13658158000103/2026/127"
+   },
+   "regra": "empresa-recente",
+   "detalhe": "CNPJ com início de atividade em 2026-06-18, 4 mês(es) antes da assinatura.",
+   "prioridade": 63
+  },
+  {
+   "contrato": {
+    "id": "14060602000149-2-000744/2026",
+    "orgao": "MUNICIPIO DE SAO GONCALO DOS CAMPOS",
+    "municipio": "São Gonçalo dos Campos",
+    "uf": "BA",
+    "objeto": "PRESTAÇÃO DE SERVIÇOS MÉDICOS QUE TENHAM\r\nHABILITAÇÃO PARA O EXERCÍCIO DAS FUNÇÕES PREVISTAS NO EDITAL, PARA ATUAÇÃO NAS\r\nUNIDADES DE SAÚDE, NO ÂMBITO DA ATENÇÃO PRIMÁRIA À SAÚDE, ALÉM DE MÉDIA E ALTA\r\nCOMPLEXIDADE, VINCULADAS À SECRETARIA MUNICIPAL DE SAÚDE DE SÃO GONÇALO DOS\r\nCAMPOS-BA.",
+    "fornecedor": "HJ COSTA MEDICAL LTDA",
+    "cnpj": "67187258000110",
+    "valorInicial": 172238.76,
+    "valorAcumulado": 172238.76,
+    "assinatura": "2026-11-05",
+    "link": "https://pncp.gov.br/app/contratos/14060602000149/2026/744"
+   },
+   "regra": "empresa-recente",
+   "detalhe": "CNPJ com início de atividade em 2026-06-03, 5 mês(es) antes da assinatura.",
+   "prioridade": 63
+  },
+  {
+   "contrato": {
+    "id": "08677960000100-2-000095/2026",
+    "orgao": "FUNDO MUNICIPAL DE SAUDE DE TAQUARITINGA DO NORTE",
+    "municipio": "Taquaritinga do Norte",
+    "uf": "PE",
+    "objeto": "Contratação de empresa especializada no fornecimento de Gêneros Alimentícios (perecíveis e não perecíveis) para atender as demandas do Fundo Municipal de Saúde do município de Taquaritinga do Norte - PE",
+    "fornecedor": "JONATHAN S. BEZERRA DISTRIBUICAO COMERCIAL LTDA",
+    "cnpj": "68173310000141",
+    "valorInicial": 169045.3,
+    "valorAcumulado": 169045.3,
+    "assinatura": "2026-12-15",
+    "link": "https://pncp.gov.br/app/contratos/08677960000100/2026/95"
+   },
+   "regra": "empresa-recente",
+   "detalhe": "CNPJ com início de atividade em 2026-07-22, 4 mês(es) antes da assinatura.",
+   "prioridade": 63
+  },
+  {
+   "contrato": {
+    "id": "13880257000127-2-000383/2026",
+    "orgao": "MUNICIPIO DE XIQUE-XIQUE",
+    "municipio": "Xique-Xique",
+    "uf": "BA",
+    "objeto": "Contratação de empresa para aquisição de Materiais, Peças, Utensílios, Equipamentos, e Móveis, visando atender as necessidades das unidades de saúde, nas áreas médico hospitalar, odontologia, etimologia, laboratório e clínica veterinária, vinculado à Secretaria Municipal de Saúde de Xique-Xique/Ba",
+    "fornecedor": "MEDICAL IMPORT LTDA",
+    "cnpj": "67680402000155",
+    "valorInicial": 161640.31,
+    "valorAcumulado": 161640.31,
+    "assinatura": "2026-11-10",
+    "link": "https://pncp.gov.br/app/contratos/13880257000127/2026/383"
+   },
+   "regra": "empresa-recente",
+   "detalhe": "CNPJ com início de atividade em 2026-06-24, 4 mês(es) antes da assinatura.",
+   "prioridade": 63
+  },
+  {
+   "contrato": {
+    "id": "14126692000123-2-000070/2026",
+    "orgao": "MUNICIPIO DE CONDE",
+    "municipio": "Conde",
+    "uf": "BA",
+    "objeto": "O presente termo tem por objeto o Chamamento Público que tem por objeto o credenciamento pela Secretaria Municipal da Saúde SMS de PROFISSIONAIS DE NÍVEL SUPERIOR E PRESTAÇÃO DE SERVIÇOS MÉDICOS DA ÁREA DA SAÚDE PÚBLICA, SEM VÍNCULO EMPREGATÍCIO, PARA SUPRIR A DEMANDA DE FORMA COMPLEMENTAR NA REDE DE SAÚDE MUNICÍPIO DO CONDE/BA, conforme as especificações e condições constantes neste Edital, contemplando os critérios técnicos específicos, os pré- requisitos e os valores fixados para a realização da prestação dos serviços. Conforme as especificações e condições constantes neste Edital, contemplando os critérios técnicos específicos, os pré-requisitos e os valores fixados para a realização da prestação dos serviços.",
+    "fornecedor": "L. FELICIANO NERY SERVICOS MEDICOS LTDA",
+    "cnpj": "67120706000168",
+    "valorInicial": 157948.2,
+    "valorAcumulado": 157948.2,
     "assinatura": "2026-10-28",
-    "link": "https://pncp.gov.br/app/contratos/06115307000114/2026/401"
+    "link": "https://pncp.gov.br/app/contratos/14126692000123/2026/70"
    },
    "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-04-29, 5 mês(es) antes da assinatura.",
-   "prioridade": 64
+   "detalhe": "CNPJ com início de atividade em 2026-05-29, 4 mês(es) antes da assinatura.",
+   "prioridade": 63
   },
   {
    "contrato": {
-    "id": "04214419000105-2-000243/2026",
-    "orgao": "MUNICIPIO DE LUIS EDUARDO MAGALHAES",
-    "municipio": "Luís Eduardo Magalhães",
-    "uf": "BA",
-    "objeto": "prestação de serviços médicos\ncontínuos e afins, que tenham habilitação para o exercício das funções\nprevistas no edital, tais como consultas, exames e procedimentos, nas\nunidades de Saúde deste Município.",
-    "fornecedor": "HENNRICHS MEDICINA INTEGRADA LTDA",
-    "cnpj": "68822813000109",
-    "valorInicial": 200000,
-    "valorAcumulado": 200000,
-    "assinatura": "2026-10-05",
-    "link": "https://pncp.gov.br/app/contratos/04214419000105/2026/243"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-08-25, 1 mês(es) antes da assinatura.",
-   "prioridade": 64
-  },
-  {
-   "contrato": {
-    "id": "13646005000138-2-000161/2026",
-    "orgao": "MUNICIPIO DE ALAGOINHAS",
-    "municipio": "Alagoinhas",
-    "uf": "BA",
-    "objeto": "CREDENCIAMENTO DE PESSOAS FÍSICAS E/OU JURÍDICAS PARA A PRESTAÇÃO DE SERVIÇOS MÉDICOS, NAS ESPECIALIDADES DE CLÍNICA GERAL, REUMATOLOGIA, NEUROPEDIATRIA, HEMATOLOGIA, GASTROENTEROLOGIA, GASTROPEDIATRIA, ANGIOLOGIA, MEDICINA DO TRABALHO E MÉDICO SOCORRISTA, DESTINADO AO PREENCHIMENTO DAS VAGAS REMANESCENTES DO CREDENCIAMENTO ANTERIORMENTE REALIZADO POR MEIO DO EDITAL Nº 001/2025, DECORRENTES DA AUSÊNCIA DE INTERESSADOS HABILITADOS E/OU DO DESLIGAMENTO DE PROFISSIONAIS ANTERIORMENTE CREDENCIADOS, VISANDO ATENDER ÀS NECESSIDADES DA REDE MUNICIPAL DE SAÚDE E ASSEGURAR A CONTINUIDADE, A REGULARIDADE E A AMPLIAÇÃO DA ASSISTÊNCIA MÉDICA À POPULAÇÃO",
-    "fornecedor": "SERVIÇOS MEDICOS FM LTDA",
-    "cnpj": "68111143000104",
-    "valorInicial": 192000,
-    "valorAcumulado": 192000,
-    "assinatura": "2026-10-29",
-    "link": "https://pncp.gov.br/app/contratos/13646005000138/2026/161"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-07-20, 3 mês(es) antes da assinatura.",
-   "prioridade": 64
-  },
-  {
-   "contrato": {
-    "id": "13646005000138-2-000162/2026",
-    "orgao": "MUNICIPIO DE ALAGOINHAS",
-    "municipio": "Alagoinhas",
-    "uf": "BA",
-    "objeto": "CREDENCIAMENTO DE PESSOAS FÍSICAS E/OU JURÍDICAS PARA A PRESTAÇÃO DE SERVIÇOS MÉDICOS, NAS ESPECIALIDADES DE CLÍNICA GERAL, REUMATOLOGIA, NEUROPEDIATRIA, HEMATOLOGIA, GASTROENTEROLOGIA, GASTROPEDIATRIA, ANGIOLOGIA, MEDICINA DO TRABALHO E MÉDICO SOCORRISTA, DESTINADO AO PREENCHIMENTO DAS VAGAS REMANESCENTES DO CREDENCIAMENTO ANTERIORMENTE REALIZADO POR MEIO DO EDITAL Nº 001/2025, DECORRENTES DA AUSÊNCIA DE INTERESSADOS HABILITADOS E/OU DO DESLIGAMENTO DE PROFISSIONAIS ANTERIORMENTE CREDENCIADOS, VISANDO ATENDER ÀS NECESSIDADES DA REDE MUNICIPAL DE SAÚDE E ASSEGURAR A CONTINUIDADE, A REGULARIDADE E A AMPLIAÇÃO DA ASSISTÊNCIA MÉDICA À POPULAÇÃO",
-    "fornecedor": "SERVIÇOS MEDICOS FM LTDA",
-    "cnpj": "68111143000104",
-    "valorInicial": 192000,
-    "valorAcumulado": 192000,
-    "assinatura": "2026-10-29",
-    "link": "https://pncp.gov.br/app/contratos/13646005000138/2026/162"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-07-20, 3 mês(es) antes da assinatura.",
-   "prioridade": 64
-  },
-  {
-   "contrato": {
-    "id": "14105191000160-2-000085/2026",
-    "orgao": "MUNICIPIO DE RIACHO DE SANTANA",
-    "municipio": "Riacho de Santana",
-    "uf": "BA",
-    "objeto": "Prestação de Serviços como Clínico Geral e Generalista, para atendimento aos usuários do Sistema Único de Saúde, da rede pública municipal de saúde, na Atenção Básica (USF), no Município de Riacho de Santana-BA",
-    "fornecedor": "CENTRO MEDICO SOUZA MALHEIRO LTDA",
-    "cnpj": "68283414000109",
-    "valorInicial": 191510.7399,
-    "valorAcumulado": 191510.7399,
-    "assinatura": "2026-09-25",
-    "link": "https://pncp.gov.br/app/contratos/14105191000160/2026/85"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-07-29, 1 mês(es) antes da assinatura.",
-   "prioridade": 64
-  },
-  {
-   "contrato": {
-    "id": "13751102000190-2-000082/2026",
-    "orgao": "MUNICIPIO DE ITAPETINGA",
-    "municipio": "Itapetinga",
-    "uf": "BA",
-    "objeto": "Constitui objeto do presente instrumento, a contratação emergencial de Empresa para higienização de enxoval hospitalar, envolvendo o processamento de roupas e tecidos em geral em todas as suas etapas, desde o recebimento até a entrega das roupas para o Hospital Municipal Virginia Hagge. SEC. SAÚDE.",
-    "fornecedor": "HIGILAV LANVANDERIA HOSPITALAR LTDA",
-    "cnpj": "66637568000126",
-    "valorInicial": 187500,
-    "valorAcumulado": 187500,
-    "assinatura": "2026-09-30",
-    "link": "https://pncp.gov.br/app/contratos/13751102000190/2026/82"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-05-05, 4 mês(es) antes da assinatura.",
-   "prioridade": 64
-  },
-  {
-   "contrato": {
-    "id": "07443708000166-2-000294/2026",
-    "orgao": "MUNICIPIO DE JAGUARIBE",
-    "municipio": "Jaguaribe",
-    "uf": "CE",
-    "objeto": "REGISTRO DE PREÇOS VISANDO À FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE PARA ATENDER AS NECESSIDADES DA PREFEITURA MUNICIPAL DE JAGUARIBE, ATRAVÉS DA SECRETARIA DE EDUCAÇÃO E CULTURA DO MUNICÍPIO DE JAGUARIBE/CE.",
-    "fornecedor": "CAMILO COMERCIAL LTDA",
-    "cnpj": "67061870000141",
-    "valorInicial": 183229.1,
-    "valorAcumulado": 183229.1,
-    "assinatura": "2026-09-25",
-    "link": "https://pncp.gov.br/app/contratos/07443708000166/2026/294"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-05-29, 3 mês(es) antes da assinatura.",
-   "prioridade": 64
-  },
-  {
-   "contrato": {
-    "id": "13915632000127-2-000399/2026",
-    "orgao": "MUNICIPIO DE JUAZEIRO",
-    "municipio": "Juazeiro",
-    "uf": "BA",
-    "objeto": "Contratação de serviços advocatícios técnicos especializados, de natureza predominantemente intelectual, para assessoramento e consultoria jurídico legislativa e de governança normativa aplicados aos processos administrativos, financeiros e orçamentários da Secretaria Municipal da Fazenda e Finanças - SEFIN/SEFAZ.",
-    "fornecedor": "GABRIEL VIANNA SOCIEDADE INDIVIDUAL DE ADVOCACIA",
-    "cnpj": "68749816000156",
-    "valorInicial": 180000,
-    "valorAcumulado": 180000,
-    "assinatura": "2026-10-09",
-    "link": "https://pncp.gov.br/app/contratos/13915632000127/2026/399"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-08-24, 1 mês(es) antes da assinatura.",
-   "prioridade": 64
-  },
-  {
-   "contrato": {
-    "id": "13915632000127-2-000404/2026",
-    "orgao": "MUNICIPIO DE JUAZEIRO",
-    "municipio": "Juazeiro",
-    "uf": "BA",
-    "objeto": "Constitui objeto a prestação continuada de serviços técnicos especializados, de natureza predominantemente intelectual, de assessoramento e consultoria jurídico-legislativa, procedimentalização de atos e governança normativa aplicados aos processos administrativos, financeiros e orçamentários da Secretaria Municipal da Fazenda e Finanças - SEFIN/SEFAZ, sem dedicação exclusiva de mão de obra, pelo prazo inicial de 12 (doze) meses.",
-    "fornecedor": "GABRIEL VIANNA SOCIEDADE INDIVIDUAL DE ADVOCACIA",
-    "cnpj": "68749816000156",
-    "valorInicial": 180000,
-    "valorAcumulado": 180000,
-    "assinatura": "2026-10-09",
-    "link": "https://pncp.gov.br/app/contratos/13915632000127/2026/404"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-08-24, 1 mês(es) antes da assinatura.",
-   "prioridade": 64
-  },
-  {
-   "contrato": {
-    "id": "13927819000140-2-000208/2026",
-    "orgao": "MUNICIPIO DE LAURO DE FREITAS",
-    "municipio": "Lauro de Freitas",
-    "uf": "BA",
-    "objeto": "Objeto do Contrato: Credenciamento de pessoa jurídica para prestação de serviços de MÉDICO EMERGENCISTA ADULTO na rede de atenção à saúde, de forma complementar a rede municipal, aos usuários do SUS residentes no Município de Lauro de Freitas - BA, atendidas as condições mínimas de participação estabelecidas neste instrumento e seus anexos, atendidas as condições mínimas de participação estabelecidas neste instrumento, no Edital de Credenciamento n. 002/2025 e seus anexos. Dotação Orçamentária: 23.2301.10.301.0012.2359.3903900. FONTES: 15001002/ 16000000. Valor: R$ 175.176,00 (cento e setenta e cinco mil, cento setenta e seis reais). Prazo de vigência: 12 (doze) meses, contados a partir da data de sua assinatura",
-    "fornecedor": "MEDGARDEN SAUDE DA MULHER E BEM ESTAR LTDA",
-    "cnpj": "67730862000140",
-    "valorInicial": 175176,
-    "valorAcumulado": 175176,
-    "assinatura": "2026-09-28",
-    "link": "https://pncp.gov.br/app/contratos/13927819000140/2026/208"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-06-29, 2 mês(es) antes da assinatura.",
-   "prioridade": 64
-  },
-  {
-   "contrato": {
-    "id": "13927819000140-2-000222/2026",
-    "orgao": "MUNICIPIO DE LAURO DE FREITAS",
-    "municipio": "Lauro de Freitas",
-    "uf": "BA",
-    "objeto": "Objeto do Contrato: Credenciamento de pessoa jurídica para prestação de serviços de MÉDICO EMERGENCISTA ADULTO, na rede de atenção à saúde, de forma complementar a rede municipal, aos usuários do SUS residentes no Município de Lauro de Freitas - BA, atendidas as condições mínimas de participação estabelecidas neste instrumento e seus anexos, atendidas as condições mínimas de participação estabelecidas neste instrumento, no Edital de Credenciamento n.° 002/2025 e seus anexos. Dotação Orçamentária: 23.2301.10.301.0012.2359.3903900. FONTES: 15001002 / 16000000. Valor: R$ 175.176,00 (cento e setenta e cinco mil, cento e setenta e seis reais). Prazo de vigência: 12 (doze) meses, contados a partir da data de sua assinatura.",
-    "fornecedor": "HALO SERVICOS MEDICOS MEDICOS LTDA",
-    "cnpj": "67046058000147",
-    "valorInicial": 175176,
-    "valorAcumulado": 175176,
-    "assinatura": "2026-09-28",
-    "link": "https://pncp.gov.br/app/contratos/13927819000140/2026/222"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-05-28, 4 mês(es) antes da assinatura.",
-   "prioridade": 64
-  },
-  {
-   "contrato": {
-    "id": "13071253000106-2-000086/2026",
+    "id": "13071253000106-2-000152/2025",
     "orgao": "MUNICIPIO DE PRESIDENTE TANCREDO NEVES",
     "municipio": "Presidente Tancredo Neves",
     "uf": "BA",
-    "objeto": "CREDENCIAMENTO DE SERVICOS MEDICOS \r\nESPECIALIZADOS PARA A PRESTACAO DE SERVICOS TECNICOS PROFISSIONAIS NA \r\nSUA AREA DE FORMACAO A FIM DE ATENDER OS USUARIOS DO SERVICO PUBLICO DE \r\nSAUDE DO MUNICIPIO DE PRESIDENTE TANCREDO NEVES BAHIA",
-    "fornecedor": "FSSOUZA SERVICOS MEDICOS LTDA",
-    "cnpj": "67297362000167",
-    "valorInicial": 162000,
-    "valorAcumulado": 162000,
-    "assinatura": "2026-08-27",
-    "link": "https://pncp.gov.br/app/contratos/13071253000106/2026/86"
+    "objeto": " CONSULTORIA E \r\nASSESSORIA JURIDICA ESPECIALIZADA NO RAMO DE DIREITO PUBLICO ABRANGENDO \r\nPRINCIPALMENTE AS AREAS DE ASSESSORIA JURIDICA  ADMINISTRATIVA NOS PROCESSOS \r\nINTERNOS VINCULADOS A PRESTACAO DE CONTAS INCLUSIVE COM ORIENTACOES E \r\nAUXILIO DE ELABORACAO DE RESPOSTAS AS NOTIFICACOES DO TRIBUNAL DE CONTAS DO \r\nmunicipio  TCM",
+    "fornecedor": "JEAN CARLOS SOUZA FERREIRA SOCIEDADE INDIVIDUAL  DE ADVOCACIA",
+    "cnpj": "58242875000180",
+    "valorInicial": 156000,
+    "valorAcumulado": 156000,
+    "assinatura": "2025-04-04",
+    "link": "https://pncp.gov.br/app/contratos/13071253000106/2025/152"
    },
    "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-06-12, 2 mês(es) antes da assinatura.",
+   "detalhe": "CNPJ com início de atividade em 2024-11-26, 4 mês(es) antes da assinatura.",
    "prioridade": 63
   },
   {
    "contrato": {
-    "id": "07443708000166-2-000302/2026",
-    "orgao": "MUNICIPIO DE JAGUARIBE",
-    "municipio": "Jaguaribe",
-    "uf": "CE",
-    "objeto": "REGISTRO DE PREÇOS VISANDO À FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAL DE LIMPEZA E HIGIENIZAÇÃO PARA ATENDER ÀS NECESSIDADES DAS UNIDADES ADMINISTRATIVAS DO MUNICÍPIO DE JAGUARIBE/CE",
-    "fornecedor": "CAMILO COMERCIAL LTDA",
-    "cnpj": "67061870000141",
-    "valorInicial": 153950.74,
-    "valorAcumulado": 153950.74,
-    "assinatura": "2026-09-21",
-    "link": "https://pncp.gov.br/app/contratos/07443708000166/2026/302"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-05-29, 3 mês(es) antes da assinatura.",
-   "prioridade": 63
-  },
-  {
-   "contrato": {
-    "id": "07443708000166-2-000305/2026",
-    "orgao": "MUNICIPIO DE JAGUARIBE",
-    "municipio": "Jaguaribe",
-    "uf": "CE",
-    "objeto": "REGISTRO DE PREÇOS VISANDO À FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAL DE LIMPEZA E HIGIENIZAÇÃO PARA ATENDER ÀS NECESSIDADES DAS UNIDADES ADMINISTRATIVAS DO MUNICÍPIO DE JAGUARIBE/CE",
-    "fornecedor": "CAMILO COMERCIAL LTDA",
-    "cnpj": "67061870000141",
-    "valorInicial": 150036.07,
-    "valorAcumulado": 150036.07,
-    "assinatura": "2026-09-24",
-    "link": "https://pncp.gov.br/app/contratos/07443708000166/2026/305"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-05-29, 3 mês(es) antes da assinatura.",
-   "prioridade": 63
-  },
-  {
-   "contrato": {
-    "id": "07541279000160-2-000065/2026",
-    "orgao": "MUNICIPIO DE JUCAS",
-    "municipio": "Jucás",
-    "uf": "CE",
-    "objeto": "Contratação, por inexigibilidade de licitação, de profissional do setor artístico, Cantor THALES PLAY, para realização de apresentação artística musical durante o evento comemorativo dos 203 anos de Emancipação Política do Município, promovido pela Secretaria Municipal de Cultura e Turismo, a ser realizado no dia 17 de outubro de 2026, nos termos do art. 74, inciso II, da Lei Federal nº 14.133/2021.",
-    "fornecedor": "PLAY PRODUCOES LTDA",
-    "cnpj": "69178792000195",
-    "valorInicial": 150000,
-    "valorAcumulado": 150000,
-    "assinatura": "2026-10-09",
-    "link": "https://pncp.gov.br/app/contratos/07541279000160/2026/65"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-09-17, 0 mês(es) antes da assinatura.",
-   "prioridade": 63
-  },
-  {
-   "contrato": {
-    "id": "14043574000151-2-000498/2026",
-    "orgao": "MUNICIPIO DE FEIRA DE SANTANA",
-    "municipio": "Feira de Santana",
+    "id": "05491593000150-2-000017/2026",
+    "orgao": "INSTITUTO DE PREVIDENCIA DOS SERVIDORES PUBLICOS DO MUNICIPIO DE MORRO DO CHAPEU",
+    "municipio": "Morro do Chapéu",
     "uf": "BA",
-    "objeto": "CHAMAMENTO PÚBLICO PARA CREDENCIAMENTO DE PESSOAS JURÍDICAS DE DIREITO PRIVADO PARA PRESTAÇÃO DE SERVIÇOS MÉDICOS, VISANDO ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE DE FEIRA DE SANTANA - BA",
-    "fornecedor": "VERITA SERVICOS MEDICOS LTDA",
-    "cnpj": "67100417000105",
-    "valorInicial": 150000,
-    "valorAcumulado": 150000,
-    "assinatura": "2026-10-01",
-    "link": "https://pncp.gov.br/app/contratos/14043574000151/2026/498"
+    "objeto": "Contratação de empresa especializada para a prestação dos serviços de auditoria externa para certificação institucional no Programa de Certificação Institucional e Modernização da Gestão dos Regimes Próprios de Previdência Social (Pró-Gestão RPPS), no Nível de Aderência II, incluindo pré-auditoria, auditoria de certificação e auditorias de supervisão, em favor do Instituto de Previdência dos Servidores Públicos de Morro do Chapéu (MorroPrev), conforme as especificações, quantidades e condições constantes do Termo de Referência (Anexo I).",
+    "fornecedor": "ONC - ORGANISMO NACIONAL DE CERTIFICACAO DE SISTEMAS DE GESTAO EMPRESARIAL LTDA",
+    "cnpj": "44102941000101",
+    "valorInicial": 12200,
+    "valorAcumulado": 18200,
+    "assinatura": "2026-12-08",
+    "link": "https://pncp.gov.br/app/contratos/05491593000150/2026/17"
    },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-06-01, 4 mês(es) antes da assinatura.",
-   "prioridade": 63
-  },
-  {
-   "contrato": {
-    "id": "01598970000101-2-000022/2026",
-    "orgao": "MUNICIPIO DE SENADOR LA ROCQUE",
-    "municipio": "Senador La Rocque",
-    "uf": "MA",
-    "objeto": "CONTRATAÇÃO DE SHOW ARTÍSTICO PARA APRESENTAÇÃO DO CANTOR “ALLÊ NO BEAT” o) NA REALIZAÇÃO DO 30º ANIVERSARIO DO MUNICÍPIO SENADOR LA ROCQUE — MA, A SER REALIZADO NO DIA 07 DE NOVEMBRO DE 2026.",
-    "fornecedor": "ALLE NO BEAT PRODUCOES ARTISTICAS LTDA",
-    "cnpj": "68457444000194",
-    "valorInicial": 150000,
-    "valorAcumulado": 150000,
-    "assinatura": "2026-10-27",
-    "link": "https://pncp.gov.br/app/contratos/01598970000101/2026/22"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-08-07, 2 mês(es) antes da assinatura.",
-   "prioridade": 63
-  },
-  {
-   "contrato": {
-    "id": "07684756000146-2-000289/2026",
-    "orgao": "MUNICIPIO DE ARACATI",
-    "municipio": "Aracati",
-    "uf": "CE",
-    "objeto": "REGISTRO DE PRECOS PARA FUTURA E EVENTUAL CONTRATACAO DE EMPRESA PARA FORNECIMENTO DE LANCHES E REFEICOES PARA ATENDER A NECESSIDADE DA SECRETARIA MUNICIPAL DE ESPORTE E LAZER DO MUNICIPIO DO ARACATI/CE.",
-    "fornecedor": "ICONE SERVICOS LTDA",
-    "cnpj": "67675179000158",
-    "valorInicial": 149500,
-    "valorAcumulado": 0,
-    "assinatura": "2026-10-09",
-    "link": "https://pncp.gov.br/app/contratos/07684756000146/2026/289"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-06-25, 3 mês(es) antes da assinatura.",
-   "prioridade": 63
-  },
-  {
-   "contrato": {
-    "id": "16430381000189-2-000006/2026",
-    "orgao": "CAMARA MUNICIPAL DE SANTANA",
-    "municipio": "Santana",
-    "uf": "BA",
-    "objeto": "[LICITANET] - Prestação de serviços técnicos especializados de assessoria e consultoria contábil especializada em CONTABILIDADE APLICADA AO SETOR PÚBLICO (CASP) e FINANÇAS PÚBLICAS, compreendendo o acompanhamento dos registros contábeis patrimoniais, orçamentários e de controle, o assessoramento na execução orçamentária e gestão financeira, com verificação do cumprimento dos limites e condições estabelecidos pela Constituição Federal e Lei de Responsabilidade Fiscal, elaboração das prestações de contas mensais e anuais, nos aspectos de natureza contábil, orientação na elaboração e revisão dos relatórios da Lei de Responsabilidade Fiscal e defesa das notificações do Tribunal de Contas dos Municípios nos aspectos contábeis, para a Câmara Municipal de Santana - BA.",
-    "fornecedor": "ALVES ASSESSORIA CONTABIL LTDA",
-    "cnpj": "63666139000199",
-    "valorInicial": 144000,
-    "valorAcumulado": 0,
-    "assinatura": "2026-01-05",
-    "link": "https://pncp.gov.br/app/contratos/16430381000189/2026/6"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2025-11-14, 1 mês(es) antes da assinatura.",
-   "prioridade": 63
-  },
-  {
-   "contrato": {
-    "id": "07443708000166-2-000295/2026",
-    "orgao": "MUNICIPIO DE JAGUARIBE",
-    "municipio": "Jaguaribe",
-    "uf": "CE",
-    "objeto": "REGISTRO DE PREÇOS VISANDO À FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE PARA ATENDER AS NECESSIDADES DA PREFEITURA MUNICIPAL DE JAGUARIBE, ATRAVÉS DA SECRETARIA DE EDUCAÇÃO E CULTURA DO MUNICÍPIO DE JAGUARIBE/CE.",
-    "fornecedor": "CAMILO COMERCIAL LTDA",
-    "cnpj": "67061870000141",
-    "valorInicial": 143960.73,
-    "valorAcumulado": 143960.73,
-    "assinatura": "2026-09-25",
-    "link": "https://pncp.gov.br/app/contratos/07443708000166/2026/295"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-05-29, 3 mês(es) antes da assinatura.",
-   "prioridade": 63
-  },
-  {
-   "contrato": {
-    "id": "08882730000175-2-000049/2026",
-    "orgao": "MUNICIPIO DE SAO JOSE DE ESPINHARAS",
-    "municipio": "São José de Espinharas",
-    "uf": "PB",
-    "objeto": "Aquisição de argamassa (cimento) utilizado em obras e serviços de engenharia, destinado às diversas secretarias do Município de São José de Espinharas/PB.",
-    "fornecedor": "DIMECON MATERIAIS",
-    "cnpj": "68630826000178",
-    "valorInicial": 142500,
-    "valorAcumulado": 142500,
-    "assinatura": "2026-10-16",
-    "link": "https://pncp.gov.br/app/contratos/08882730000175/2026/49"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-08-17, 1 mês(es) antes da assinatura.",
-   "prioridade": 63
-  },
-  {
-   "contrato": {
-    "id": "08889297000108-2-000047/2026",
-    "orgao": "MUNICIPIO DE NOVA OLINDA",
-    "municipio": "Nova Olinda",
-    "uf": "PB",
-    "objeto": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS CONTÁBEIS, SENDO: REGISTRO CONTÁBIL DIÁRIO, ELABORAÇÃO DE BALANCETES MENSAIS, BALANCO ANUAL, RGF, SAGRES, LDO E LOA, VISANDO ATENDER AS NECESSIDADES DA PREFEITURA MUNICIPAL DE NOVA OLINDA PB",
-    "fornecedor": "SAFER CONTABIL LTDA",
-    "cnpj": "64668944000114",
-    "valorInicial": 137800,
-    "valorAcumulado": 137800,
-    "assinatura": "2026-02-02",
-    "link": "https://pncp.gov.br/app/contratos/08889297000108/2026/47"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-01-22, 0 mês(es) antes da assinatura.",
-   "prioridade": 63
-  },
-  {
-   "contrato": {
-    "id": "06184253000149-2-000193/2026",
-    "orgao": "MUNICIPIO DE PEDREIRAS",
-    "municipio": "Pedreiras",
-    "uf": "MA",
-    "objeto": "Locacao de um imovel, localizada na Rua Eurico Ribeiro, no 400, Bairro Centro, destinado ao funcionamento da Estacao TECH, em atendimento a necessidade apresentada pela Secretaria Municipal de Educacao.",
-    "fornecedor": "RT ATIVOS IMOBILIARIOS LTDA",
-    "cnpj": "68547357000128",
-    "valorInicial": 132000,
-    "valorAcumulado": 0,
-    "assinatura": "2026-10-09",
-    "link": "https://pncp.gov.br/app/contratos/06184253000149/2026/193"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-08-12, 1 mês(es) antes da assinatura.",
-   "prioridade": 63
-  },
-  {
-   "contrato": {
-    "id": "13892187000127-2-000092/2026",
-    "orgao": "MUNICIPIO DE NOVA ITARANA",
-    "municipio": "Nova Itarana",
-    "uf": "BA",
-    "objeto": "Atendimento Educacional Especializado (AEE) do CAEEM – Centro de Atendimento Educacional Especializado Multidisciplinar, da Secretaria Municipal de Educação, Cultura, Esporte e Lazer de Nova Itarana, Bahia, ",
-    "fornecedor": " THAIS MIRANDA SERVICOS DE PSICOLOGIA LTDA",
-    "cnpj": "66770781000101",
-    "valorInicial": 129600,
-    "valorAcumulado": 129600,
-    "assinatura": "2026-10-07",
-    "link": "https://pncp.gov.br/app/contratos/13892187000127/2026/92"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-05-13, 4 mês(es) antes da assinatura.",
-   "prioridade": 63
-  },
-  {
-   "contrato": {
-    "id": "07443708000166-2-000304/2026",
-    "orgao": "MUNICIPIO DE JAGUARIBE",
-    "municipio": "Jaguaribe",
-    "uf": "CE",
-    "objeto": "REGISTRO DE PREÇOS VISANDO À FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAL DE LIMPEZA E HIGIENIZAÇÃO PARA ATENDER ÀS NECESSIDADES DAS UNIDADES ADMINISTRATIVAS DO MUNICÍPIO DE JAGUARIBE/CE",
-    "fornecedor": "CAMILO COMERCIAL LTDA",
-    "cnpj": "67061870000141",
-    "valorInicial": 126529.21,
-    "valorAcumulado": 126529.21,
-    "assinatura": "2026-09-21",
-    "link": "https://pncp.gov.br/app/contratos/07443708000166/2026/304"
-   },
-   "regra": "empresa-recente",
-   "detalhe": "CNPJ com início de atividade em 2026-05-29, 3 mês(es) antes da assinatura.",
-   "prioridade": 63
+   "regra": "aditivo-alto",
+   "detalhe": "Valor subiu 49,1% sobre o contratado.",
+   "prioridade": 49
   }
  ]
 }
