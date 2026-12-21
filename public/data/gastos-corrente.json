@@ -1,7 +1,7 @@
 {
  "aviso": "Valores parciais: despesas liquidadas até o último bimestre que cada prefeitura enviou ao Tesouro Nacional (SICONFI), que podem ser retificadas e não equivalem a parecer do Tribunal de Contas. Saúde e educação são despesas por função e incluem recursos de outras esferas. O percentual de pessoal vem do último quadrimestre ou semestre enviado. O ano ainda não fechou, e os mínimos legais de 15% e 25% não são avaliados aqui.",
  "fonte": "SICONFI / Tesouro Nacional (RREO Anexo 02 e RGF Anexo 01, Poder Executivo)",
- "geradoEm": "2026-12-15T06:45:58.064Z",
+ "geradoEm": "2026-12-21T19:33:59.291Z",
  "exercicio": 2026,
  "parcial": true,
  "cobertura": {
@@ -236,9 +236,9 @@
    "nome": "Balsas",
    "uf": "MA",
    "populacao": 105974,
-   "despesaTotal": 640682161.7,
-   "saude": 178606049.64,
-   "educacao": 229237471.2,
+   "despesaTotal": 640734724.79,
+   "saude": 178606653.64,
+   "educacao": 229249430.29,
    "pessoal": {
     "percentual": 53.43,
     "limite": 54,
@@ -1748,9 +1748,9 @@
    "nome": "São Bernardo",
    "uf": "MA",
    "populacao": 27910,
-   "despesaTotal": 172115028.93,
-   "saude": 60822853.84,
-   "educacao": 77557576.46,
+   "despesaTotal": 172110659.16,
+   "saude": 60625476.62,
+   "educacao": 80768439.05,
    "pessoal": {
     "percentual": 47.56,
     "limite": 54,
@@ -19547,9 +19547,9 @@
    "nome": "Feira Grande",
    "uf": "AL",
    "populacao": 23204,
-   "despesaTotal": 57088844,
-   "saude": 11972229.56,
-   "educacao": 33753484.56,
+   "despesaTotal": 82873504.1,
+   "saude": 15772164.77,
+   "educacao": 51643432.74,
    "pessoal": {
     "percentual": 50.42,
     "limite": 54,
@@ -19559,7 +19559,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -19595,7 +19595,7 @@
    "nome": "Girau do Ponciano",
    "uf": "AL",
    "populacao": 37337,
-   "despesaTotal": 114917478.58,
+   "despesaTotal": 117559378.29,
    "saude": 26358347.99,
    "educacao": 66268742.12,
    "pessoal": {
@@ -19607,7 +19607,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -24519,7 +24519,7 @@
    "saude": 29054443.16,
    "educacao": 81578922.25,
    "pessoal": {
-    "percentual": 49.46,
+    "percentual": 49.57,
     "limite": 54,
     "alerta": 48.6,
     "prudencial": 51.3,
@@ -31361,22 +31361,22 @@
    "nome": "Sátiro Dias",
    "uf": "BA",
    "populacao": 16476,
-   "despesaTotal": 81437498.75,
-   "saude": 14140574.08,
-   "educacao": 37055603.76,
+   "despesaTotal": 142764478.5,
+   "saude": 24970719.39,
+   "educacao": 63979938.17,
    "pessoal": {
-    "percentual": 44.91,
+    "percentual": 44.08,
     "limite": 54,
     "alerta": 48.6,
     "prudencial": 51.3,
-    "rcl": 157556695.23
+    "rcl": 151886202.63
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 3,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
-     "numero": 1
+     "numero": 2
     }
    }
   },
@@ -31985,9 +31985,9 @@
    "nome": "Teolândia",
    "uf": "BA",
    "populacao": 15978,
-   "despesaTotal": 73564628.91,
-   "saude": 17358321.78,
-   "educacao": 31835950.06,
+   "despesaTotal": 96641390.71,
+   "saude": 23187910.65,
+   "educacao": 40438362.61,
    "pessoal": {
     "percentual": 47.23,
     "limite": 54,
@@ -31997,7 +31997,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -32345,9 +32345,9 @@
    "nome": "Valente",
    "uf": "BA",
    "populacao": 25132,
-   "despesaTotal": 119145984.95,
-   "saude": 26104716.39,
-   "educacao": 58957233.72,
+   "despesaTotal": 91430381.47,
+   "saude": 20382909.72,
+   "educacao": 44428170.44,
    "pessoal": {
     "percentual": 53.25,
     "limite": 54,
@@ -32357,7 +32357,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 5,
+    "bimestre": 4,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
