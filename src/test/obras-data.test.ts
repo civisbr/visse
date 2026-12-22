@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { lerObras } from "@/lib/obras-data";
+import { lerObras, percentualBr } from "@/lib/obras-data";
 
 const obra = {
   id: "1.1-1",
@@ -28,6 +28,10 @@ describe("dados de obras", () => {
       ],
     });
     expect(r?.obras).toHaveLength(1);
+  });
+  it("formata percentual com vírgula", () => {
+    expect(percentualBr(1.79)).toBe("1,79%");
+    expect(percentualBr(25)).toBe("25%");
   });
   it("rejeita arquivo inválido ou data futura", () => {
     expect(lerObras({ obras: [] })).toBeNull();

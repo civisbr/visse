@@ -52,7 +52,10 @@ export function normalizarObra(i: ItemObrasGov, execucaoFisica: number | null): 
     id: i.idUnico,
     nome: i.nome.slice(0, 200),
     uf: i.uf,
-    tipo: typeof i.metaGlobal === "string" ? i.metaGlobal.slice(0, 120) : "Obra",
+    tipo:
+      typeof i.metaGlobal === "string" && !pareceCpfNoNome(i.metaGlobal)
+        ? i.metaGlobal.slice(0, 120)
+        : "Obra",
     executor:
       typeof executores[0]?.nome === "string" && !pareceCpfNoNome(executores[0].nome)
         ? executores[0].nome.slice(0, 120)
