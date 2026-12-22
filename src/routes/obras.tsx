@@ -3,14 +3,14 @@ import { useQuery } from "@tanstack/react-query";
 import { ProjectPage, meta } from "@/components/ProjectPage";
 import { ListaPorEstado } from "@/components/ListaPorEstado";
 import { DenunciaButton } from "@/components/DenunciaButton";
-import { carregarObras } from "@/lib/obras-data";
+import { carregarObras, percentualBr } from "@/lib/obras-data";
 import { dataBr, diasDesde } from "@/lib/red-flags-data";
 
 export const Route = createFileRoute("/obras")({
   head: () =>
     meta(
       "Monitor de Obras e Saúde — Visse?",
-      "Escolas, creches e postos de saúde paralisados: compare o dinheiro pago com o que foi construído.",
+      "Escolas, creches e postos de saúde paralisados: compare o valor previsto com o que foi construído.",
     ),
   component: Page,
 });
@@ -110,12 +110,12 @@ function ObrasReais() {
                 <div className="mt-3">
                   <div className="flex justify-between text-sm font-semibold">
                     <span>Obra pronta (informada)</span>
-                    <span>{o.execucaoFisica}%</span>
+                    <span>{percentualBr(o.execucaoFisica)}</span>
                   </div>
                   <div
                     className="mt-1 h-3 overflow-hidden rounded-full border border-ink bg-muted"
                     role="img"
-                    aria-label={`${o.execucaoFisica}% da obra executada`}
+                    aria-label={`${percentualBr(o.execucaoFisica)} da obra executada`}
                   >
                     <div className="h-full bg-leaf" style={{ width: `${o.execucaoFisica}%` }} />
                   </div>
@@ -137,7 +137,7 @@ function Page() {
   return (
     <ProjectPage
       titulo="Obras paradas"
-      subtitulo="A prefeitura recebeu o dinheiro. A creche ficou pronta? Veja aqui."
+      subtitulo="Veja o valor previsto e quanto da obra foi executado."
       objetivo="Mostramos obras federais paralisadas no Nordeste, com o que foi previsto e o quanto já foi construído."
       passos={[
         "Juntamos as obras da sua região",

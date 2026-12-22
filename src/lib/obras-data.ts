@@ -61,6 +61,9 @@ export function lerObras(bruto: unknown): DadosObras | null {
   };
 }
 
+export const percentualBr = (n: number) =>
+  `${n.toLocaleString("pt-BR", { maximumFractionDigits: 2 })}%`;
+
 // null = ainda não publicado (404); falha de rede ou arquivo inválido lança.
 export async function carregarObras(): Promise<DadosObras | null> {
   const r = await fetch("/data/obras.json", {
