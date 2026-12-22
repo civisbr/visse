@@ -1,7 +1,7 @@
 {
  "aviso": "Valores parciais: despesas liquidadas até o último bimestre que cada prefeitura enviou ao Tesouro Nacional (SICONFI), que podem ser retificadas e não equivalem a parecer do Tribunal de Contas. Saúde e educação são despesas por função e incluem recursos de outras esferas. O percentual de pessoal vem do último quadrimestre ou semestre enviado. O ano ainda não fechou, e os mínimos legais de 15% e 25% não são avaliados aqui.",
  "fonte": "SICONFI / Tesouro Nacional (RREO Anexo 02 e RGF Anexo 01, Poder Executivo)",
- "geradoEm": "2026-12-21T19:33:59.291Z",
+ "geradoEm": "2026-12-22T20:34:49.670Z",
  "exercicio": 2026,
  "parcial": true,
  "cobertura": {
@@ -4235,9 +4235,9 @@
    "nome": "Tanque do Piauí",
    "uf": "PI",
    "populacao": 2319,
-   "despesaTotal": 20443362.98,
-   "saude": 4501181.17,
-   "educacao": 5704839.51,
+   "despesaTotal": 25615536.14,
+   "saude": 5723037.21,
+   "educacao": 7248465.08,
    "pessoal": {
     "percentual": 36.68,
     "limite": 54,
@@ -4247,7 +4247,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -17915,9 +17915,9 @@
    "nome": "Quipapá",
    "uf": "PE",
    "populacao": 17731,
-   "despesaTotal": 72096703.21,
-   "saude": 19329674.72,
-   "educacao": 22172613.31,
+   "despesaTotal": 93668081.38,
+   "saude": 24969375.47,
+   "educacao": 29309551.61,
    "pessoal": {
     "percentual": 50.72,
     "limite": 54,
@@ -17927,7 +17927,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -20555,9 +20555,9 @@
    "nome": "Santa Luzia do Norte",
    "uf": "AL",
    "populacao": 7066,
-   "despesaTotal": 65717011.45,
-   "saude": 11177643.18,
-   "educacao": 21822643.25,
+   "despesaTotal": 50983485.11,
+   "saude": 8407076.76,
+   "educacao": 16881078.81,
    "pessoal": {
     "percentual": 36.61,
     "limite": 54,
@@ -20567,7 +20567,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 5,
+    "bimestre": 4,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -29777,9 +29777,9 @@
    "nome": "Pilão Arcado",
    "uf": "BA",
    "populacao": 37388,
-   "despesaTotal": 131320456.61,
-   "saude": 23721313,
-   "educacao": 63834369.26,
+   "despesaTotal": 168610407.02,
+   "saude": 31578008.85,
+   "educacao": 81533207.22,
    "pessoal": {
     "percentual": 48.27,
     "limite": 54,
@@ -29789,7 +29789,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
