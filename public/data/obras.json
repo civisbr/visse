@@ -1,7 +1,7 @@
 {
  "aviso": "Dados do cadastro federal de obras (ObrasGov) como estavam na data da coleta. A situação pode ter mudado; confirme na fonte oficial antes de cobrar o órgão.",
  "fonte": "ObrasGov (obrasgov.gestao.gov.br)",
- "geradoEm": "2026-12-22T19:39:55.544Z",
+ "geradoEm": "2026-12-28T19:47:50.312Z",
  "semExecucaoFisica": 0,
  "ufsComFalha": [],
  "obras": [
@@ -554,7 +554,7 @@
    "situacao": "Paralisada",
    "valorPrevisto": 13400000,
    "execucaoFisica": 42.33,
-   "dataFinalPrevista": "2026-12-31",
+   "dataFinalPrevista": "2027-12-31",
    "dataSituacao": null
   },
   {
@@ -750,6 +750,18 @@
    "dataSituacao": null
   },
   {
+   "id": "45954.29-93",
+   "nome": "Complexo Didático Multiuso de Biotecnologia e Produção - Núcleo I",
+   "uf": "BA",
+   "tipo": "Construção do Complexo Didático Multiuso de Biotecnologia e Produção - Núcleo I",
+   "executor": "UNIVERSIDADE FEDERAL DO OESTE DA BAHIA",
+   "situacao": "Paralisada",
+   "valorPrevisto": 4960000,
+   "execucaoFisica": 1,
+   "dataFinalPrevista": "2027-04-01",
+   "dataSituacao": null
+  },
+  {
    "id": "109347.29-01",
    "nome": "CONSTRUÇÃO DE UNIDADE DE ATENÇÃO ESPECIALIZADA EM SAÚDE",
    "uf": "BA",
@@ -822,18 +834,6 @@
    "dataSituacao": null
   },
   {
-   "id": "72159.29-02",
-   "nome": "703506 - CE Polivalente de Muritiba - Muritiba/BA",
-   "uf": "BA",
-   "tipo": "Escola - Projeto Próprio",
-   "executor": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
-   "situacao": "Paralisada",
-   "valorPrevisto": 99974.11,
-   "execucaoFisica": 75.39,
-   "dataFinalPrevista": "2018-09-22",
-   "dataSituacao": null
-  },
-  {
    "id": "72153.29-84",
    "nome": "703506/10 - CE Edgard Santos- Governador Mangabeira/BA",
    "uf": "BA",
@@ -854,6 +854,18 @@
    "situacao": "Paralisada",
    "valorPrevisto": 99974.11,
    "execucaoFisica": 67.86,
+   "dataFinalPrevista": "2018-09-22",
+   "dataSituacao": null
+  },
+  {
+   "id": "72159.29-02",
+   "nome": "703506 - CE Polivalente de Muritiba - Muritiba/BA",
+   "uf": "BA",
+   "tipo": "Escola - Projeto Próprio",
+   "executor": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+   "situacao": "Paralisada",
+   "valorPrevisto": 99974.11,
+   "execucaoFisica": 75.39,
    "dataFinalPrevista": "2018-09-22",
    "dataSituacao": null
   },

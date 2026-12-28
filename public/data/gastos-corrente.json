@@ -1,7 +1,7 @@
 {
  "aviso": "Valores parciais: despesas liquidadas até o último bimestre que cada prefeitura enviou ao Tesouro Nacional (SICONFI), que podem ser retificadas e não equivalem a parecer do Tribunal de Contas. Saúde e educação são despesas por função e incluem recursos de outras esferas. O percentual de pessoal vem do último quadrimestre ou semestre enviado. O ano ainda não fechou, e os mínimos legais de 15% e 25% não são avaliados aqui.",
  "fonte": "SICONFI / Tesouro Nacional (RREO Anexo 02 e RGF Anexo 01, Poder Executivo)",
- "geradoEm": "2026-12-22T20:34:49.670Z",
+ "geradoEm": "2026-12-28T20:16:15.930Z",
  "exercicio": 2026,
  "parcial": true,
  "cobertura": {
@@ -17747,9 +17747,9 @@
    "nome": "Pedra",
    "uf": "PE",
    "populacao": 23671,
-   "despesaTotal": 75928336.06,
-   "saude": 19315483.51,
-   "educacao": 22570710.84,
+   "despesaTotal": 98340542.27,
+   "saude": 25890710.4,
+   "educacao": 28858035.46,
    "pessoal": {
     "percentual": 39.26,
     "limite": 54,
@@ -17759,7 +17759,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -19067,9 +19067,9 @@
    "nome": "Anadia",
    "uf": "AL",
    "populacao": 14167,
-   "despesaTotal": 74572760.9,
-   "saude": 18292645.29,
-   "educacao": 33314805.63,
+   "despesaTotal": 95714537.82,
+   "saude": 23324056.46,
+   "educacao": 43405780.71,
    "pessoal": {
     "percentual": 59.25,
     "limite": 54,
@@ -19079,7 +19079,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -23819,9 +23819,9 @@
    "nome": "Boa Nova",
    "uf": "BA",
    "populacao": 14008,
-   "despesaTotal": 87370906.2,
-   "saude": 17311963.06,
-   "educacao": 39925152.97,
+   "despesaTotal": 64783358.81,
+   "saude": 13198489.07,
+   "educacao": 27799790.35,
    "pessoal": {
     "percentual": 45.55,
     "limite": 54,
@@ -23831,7 +23831,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 5,
+    "bimestre": 4,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
@@ -25959,18 +25959,18 @@
    "saude": 2411218.32,
    "educacao": 5576114.47,
    "pessoal": {
-    "percentual": 44.38,
+    "percentual": 42.48,
     "limite": 54,
     "alerta": 48.6,
     "prudencial": 51.3,
-    "rcl": 45998639.48
+    "rcl": 50857362.39
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
     "bimestre": 2,
     "pessoal": {
      "tipo": "Q",
-     "numero": 1
+     "numero": 2
     }
    }
   },
@@ -31313,9 +31313,9 @@
    "nome": "São Sebastião do Passé",
    "uf": "BA",
    "populacao": 42944,
-   "despesaTotal": 158094954.97,
-   "saude": 42102587.5,
-   "educacao": 47523010.81,
+   "despesaTotal": 206327141.99,
+   "saude": 54661907.29,
+   "educacao": 63459254.21,
    "pessoal": {
     "percentual": 49.88,
     "limite": 54,
@@ -31325,7 +31325,7 @@
    },
    "rgfPeriodicidade": "quadrimestral",
    "periodo": {
-    "bimestre": 4,
+    "bimestre": 5,
     "pessoal": {
      "tipo": "Q",
      "numero": 2
